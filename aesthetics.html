@@ -17,6 +17,13 @@
 .aes-tab.on{color:var(--text);border-color:rgba(91,124,250,.45);background:rgba(91,124,250,.12)}
 .aes-search{margin-left:auto;display:flex;align-items:center;gap:8px;height:36px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.02)}
 .aes-search input{background:none;border:0;outline:0;color:var(--text);font:inherit;font-size:13px;width:220px}
+.aes-toggle{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.02);color:var(--muted);font:inherit;font-size:13px;cursor:pointer;user-select:none;transition:all .25s var(--ease)}
+.aes-toggle:hover{border-color:var(--line-strong);color:var(--text)}
+.aes-toggle .dot{width:30px;height:16px;border-radius:999px;background:var(--line-strong);position:relative;transition:background .25s var(--ease);flex:none}
+.aes-toggle .dot::after{content:"";position:absolute;top:2px;left:2px;width:12px;height:12px;border-radius:50%;background:#fff;transition:transform .25s var(--ease)}
+.aes-toggle.on{color:var(--text);border-color:rgba(91,124,250,.45);background:rgba(91,124,250,.12)}
+.aes-toggle.on .dot{background:var(--accent)}
+.aes-toggle.on .dot::after{transform:translateX(14px)}
 .aes-stat{font-size:12.5px;color:var(--muted-2);margin:14px 0 0}
 .aes-grid{padding:22px 0 80px;columns:4;column-gap:16px}
 .aes-card{break-inside:avoid;margin:0 0 16px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel-2);cursor:zoom-in;transition:border-color .25s var(--ease),transform .25s var(--ease)}
@@ -61,9 +68,10 @@
         <div><div class="sec-label">ARCHIVE / Aesthetics</div><h2 class="sec-title">美学收集 · 视觉拆解</h2></div>
         <p class="sec-desc">两个图库视图：按画面内容分类的美学参考素材，以及按详情页配方拆解的视觉卡片。点击可看大图。</p>
       </div>
-      <p class="aes-lede">美学收集共 209 张，按产品摄影、空间场景、版式海报、插画等八类整理；拆解卡片共 34 张，按品类归纳底色 / 强调色 / 主标 / 信任暗示等可复用配方。</p>
+      <p class="aes-lede" id="aesLede">美学收集按产品摄影、空间场景、版式海报、插画等八类整理；拆解卡片共 34 张，按品类归纳底色 / 强调色 / 主标 / 信任暗示等可复用配方。</p>
       <div class="aes-bar">
         <div class="aes-tabs" id="aesTabs" role="tablist"></div>
+        <button class="aes-toggle" id="aesToggle" type="button" title="隐藏带 AI 生成角标、第三方水印或平台截图的素材"><span class="dot"></span><span id="aesToggleText">隐藏带水印素材</span></button>
         <label class="aes-search"><input id="aesQ" type="search" placeholder="按分类 / 文件名 / 标题筛选" autocomplete="off"></label>
       </div>
       <p class="aes-stat" id="aesStat"></p>
@@ -82,18 +90,22 @@
   var C = window.INSP_CARDS || { groups: [] };
   var cards = [];
   C.groups.forEach(function(g){ g.items.forEach(function(it){ it.g = g.n; cards.push(it); }); });
-  var tab = 'photos', cur = '全部', kw = '';
+  var tab = 'photos', cur = '全部', kw = '', hideFlagged = true;
   var tabsEl = document.getElementById('aesTabs'), grid = document.getElementById('aesGrid');
   var q = document.getElementById('aesQ'), stat = document.getElementById('aesStat');
+  var toggle = document.getElementById('aesToggle'), toggleText = document.getElementById('aesToggleText');
+  var flagged = P.items.filter(function(it){ return it.w; }).length;
+  var visible = function(){ return P.items.filter(function(it){ return !hideFlagged || !it.w; }); };
   var esc = function(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); };
   function renderTabs(){
     tabsEl.innerHTML = '';
-    [['photos','美学收集 '+P.items.length],['cards','拆解卡片 '+cards.length]].forEach(function(pair){
+    [['photos','美学收集 '+visible().length],['cards','拆解卡片 '+cards.length]].forEach(function(pair){
       var b = document.createElement('button'); b.type='button'; b.className='aes-tab'+(tab===pair[0]?' on':''); b.textContent=pair[1];
       b.onclick=function(){ tab=pair[0]; cur='全部'; render(); };
       tabsEl.appendChild(b);
     });
-    var names = tab==='photos' ? ['全部'].concat(P.cats.map(function(c){return c.n})) : ['全部'].concat(C.groups.map(function(g){return g.n}));
+    var vis = visible();
+    var names = tab==='photos' ? ['全部'].concat(P.cats.map(function(c){return c.n}).filter(function(n){ return vis.some(function(it){ return it.c===n; }); })) : ['全部'].concat(C.groups.map(function(g){return g.n}));
     names.forEach(function(name){
       var b=document.createElement('button'); b.type='button'; b.className='aes-tab'+(cur===name?' on':''); b.textContent=name;
       b.onclick=function(){ cur=name; render(); }; tabsEl.appendChild(b);
@@ -101,10 +113,12 @@
   }
   function render(){
     renderTabs();
+    updateToggle();
     var list;
     if(tab==='photos'){
-      list=P.items.filter(function(it){ return (cur==='全部'||it.c===cur) && (!kw||(it.t+' '+it.c).toLowerCase().indexOf(kw)>=0); });
-      stat.textContent='美学收集 · '+(cur==='全部'?'全部':cur)+' · 显示 '+list.length+' / '+P.items.length;
+      var vis=visible();
+      list=vis.filter(function(it){ return (cur==='全部'||it.c===cur) && (!kw||(it.t+' '+it.c).toLowerCase().indexOf(kw)>=0); });
+      stat.textContent='美学收集 · '+(cur==='全部'?'全部':cur)+' · 显示 '+list.length+' / '+vis.length+(hideFlagged&&flagged?'（已隐藏 '+flagged+' 张带水印素材）':'');
       grid.innerHTML=list.map(function(it){
         return '<figure class="aes-card" data-src="'+esc(it.s)+'" tabindex="0"><img loading="lazy" src="'+esc(it.s)+'" alt="'+esc(it.t)+'"><figcaption><span class="t">'+esc(it.t)+'</span><b>'+esc(it.c)+'</b></figcaption></figure>';
       }).join('');
@@ -121,6 +135,12 @@
     }
     bindLightbox();
   }
+  function updateToggle(){
+    toggle.classList.toggle('on', hideFlagged);
+    toggleText.textContent = hideFlagged ? '已隐藏 '+flagged+' 张带水印素材' : '显示全部 '+P.items.length+' 张';
+    document.getElementById('aesLede').textContent = '美学收集共 '+P.items.length+' 张，当前显示 '+visible().length+' 张，按产品摄影、空间场景、版式海报、插画等八类整理；拆解卡片共 34 张，按品类归纳底色 / 强调色 / 主标 / 信任暗示等可复用配方。';
+  }
+  toggle.addEventListener('click', function(){ hideFlagged=!hideFlagged; cur='全部'; render(); });
   function bindLightbox(){
     var box=document.getElementById('lightbox'), img=box.querySelector('img');
     grid.querySelectorAll('[data-src]').forEach(function(el){
