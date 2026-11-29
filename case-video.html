@@ -53,13 +53,13 @@
 <body>
 <section class="v-hero">
   <div class="container">
-    <a class="v-back" href="index.html#works">← 返回作品集</a>
+    <a class="v-back" href="index.html#cases">← 返回作品集</a>
     <div class="v-kick">CASE STUDY 02 / AI VIDEO &amp; MODEL SELECTION</div>
     <h1>AI 视频作品集<br><em>变形修复与模型选型</em></h1>
     <p class="v-sub">同一个雨夜跑车镜头跑了三版，从「背景崩」到「手崩」再到可用成片——这不是抽卡记录，而是发现问题、换模型、改控制的判断链。另附 5 条不同模型的视频成片，展示工具广度与场景适配能力。</p>
     <div class="v-meta">
       <div><b>主线 / THREAD</b><span>蓝色跑车 SOF 涂装雨夜 TVC，10 秒循环镜头</span></div>
-      <div><b>模型 / MODELS</b><span>即梦 / MiniMax H3 / H3_Ref2VA / AnimateDiff / 豆包 / H3Seg</span></div>
+      <div><b>模型 / MODELS</b><span>即梦 / MiniMax H3 / H3_Ref2VA / AnimateDiff</span></div>
       <div><b>日期 / DATE</b><span>2026-08 至 2026-11 ｜ 个人练习与工作流验证</span></div>
     </div>
   </div>
@@ -90,7 +90,7 @@
     <h2>成片 · 雨夜跑车 TVC</h2>
     <div class="player">
       <video src="assets/video/car_tvc_sof.mp4" poster="assets/video/car_tvc_sof_poster.jpg" controls preload="metadata">您的浏览器不支持 video 标签。</video>
-      <div class="cap"><span>10s ｜ 1920×1120 源 → 1100px 转码 ｜ H.264 + faststart</span><span>按钮可播放 / 暂停</span></div>
+      <div class="cap"><span>10s ｜ 1100×642 ｜ H.264 + faststart</span><span>按钮可播放 / 暂停</span></div>
     </div>
   </div>
 </section>
@@ -99,14 +99,13 @@
   <div class="container">
     <div class="v-h">03 / MODEL SELECTION</div>
     <h2>多模型视频作品集</h2>
-    <p class="v-lead">不同模型有不同强项：广告质感找 AnimateDiff，竖版社媒找 H3，人物表演找 Ref2VA，2D 风格找 jimeng / 豆包，氛围剪影找 1-1。下面是各取一条的实测成片。</p>
+    <p class="v-lead">不同模型有不同强项：广告质感找 AnimateDiff，竖版社媒找 H3，人物表演找 Ref2VA，2D 风格找即梦，氛围剪影找水墨模型。下面是各取一条的实测成片。</p>
     <div class="vgrid">
-      <div class="vcard"><video src="assets/video/pet_food_ad.mp4" poster="assets/video/pet_food_ad_poster.jpg" controls preload="metadata"></video><div><span class="model">ANIMATEDIFF</span><b>宠物食品广告「全肉质感。硬核喂养。」</b><span>15s · 2080×1152 · 商品广告质感，适合电商信息流。</span></div></div>
+      <div class="vcard"><video src="assets/video/pet_food_ad.mp4" poster="assets/video/pet_food_ad_poster.jpg" controls preload="metadata"></video><div><span class="model">ANIMATEDIFF</span><b>宠物食品广告「全肉质感。硬核喂养。」</b><span>15s · 1100×610 · 商品广告质感，适合电商信息流。</span></div></div>
       <div class="vcard"><video src="assets/video/orange_macro.mp4" poster="assets/video/orange_macro_poster.jpg" controls preload="metadata"></video><div><span class="model">MINIMAX H3 · T2V</span><b>橙子微缩景观</b><span>15s · 672×1216 竖版 · 微缩摄影质感，天然适配社媒 9:16。</span></div></div>
-      <div class="vcard"><video src="assets/video/anime2d_phone.mp4" poster="assets/video/anime2d_phone_poster.jpg" controls preload="metadata"></video><div><span class="model">JIMENG · 2D</span><b>2D 动画 · 看手机的女孩与窗外龙</b><span>10s · 1280×720 · 二次元叙事，60fps 流畅。</span></div></div>
-      <div class="vcard"><video src="assets/video/film_duo.mp4" poster="assets/video/film_duo_poster.jpg" controls preload="metadata"></video><div><span class="model">H3 · REF2VA</span><b>电影感双人对峙</b><span>8s · 1376×768 · 参考图驱动的人物表演，影视片段质感。</span></div></div>
+      <div class="vcard"><video src="assets/video/anime2d_phone.mp4" poster="assets/video/anime2d_phone_poster.jpg" controls preload="metadata"></video><div><span class="model">JIMENG · 2D</span><b>2D 动画 · 看手机的女孩与窗外龙</b><span>10s · 1098×618 · 二次元叙事，60fps 流畅。</span></div></div>
+      <div class="vcard"><video src="assets/video/film_duo.mp4" poster="assets/video/film_duo_poster.jpg" controls preload="metadata"></video><div><span class="model">H3 · REF2VA</span><b>电影感双人对峙</b><span>8s · 1100×614 · 参考图驱动的人物表演，影视片段质感。</span></div></div>
       <div class="vcard"><video src="assets/video/ink_silhouette.mp4" poster="assets/video/ink_silhouette_poster.jpg" controls preload="metadata"></video><div><span class="model">T2V · 竖版</span><b>水墨人物剪影</b><span>9s · 832×1504 · 东方美学氛围，适合竖版封面与社媒。</span></div></div>
-      <div class="vcard"><img src="assets/video/car_tvc_sof_poster.jpg" alt="" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover"><div><span class="model">MELIES 知识库</span><b>电影技法 424 项 / 48 桥段</b><span>分镜与运镜的底层知识库，支撑「导演思维」而非抽卡玄学。</span></div></div>
     </div>
   </div>
 </section>
@@ -116,18 +115,21 @@
     <div class="v-h">04 / QUANTIFIED</div>
     <h2>量化指标</h2>
     <div class="q">
-      <div><b>54 条</b><span>本地视频工作流产物</span></div>
-      <div><b>6 条</b><span>精选上线成片</span></div>
+      <div><b>6 条</b><span>成片（含 3 版迭代）</span></div>
+      <div><b>4 个</b><span>视频模型对比</span></div>
       <div><b>3 版</b><span>跑车迭代对照</span></div>
-      <div><b>12.7 MB</b><span>视频资产总增量</span></div>
+      <div><b>12.9 MB</b><span>6 条成片总体积</span></div>
     </div>
   </div>
 </section>
 
 <section class="v-sec">
   <div class="container">
-    <a class="v-back" href="index.html#works">← 返回作品集</a>
-    <span class="tagline">CASE 01 · LUMIA 详情页全案 ｜ CASE 03 · 国风 / 公益海报组（规划中）</span>
+    <a class="v-back" href="index.html#cases">← 返回作品集</a>
+    <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:18px">
+      <a class="tagline" href="case-lumia.html">← CASE 01 · LUMIA 详情页全案</a>
+      <a class="tagline" href="case-guofeng.html" style="margin-left:auto;color:var(--text);border-color:var(--line-strong)">CASE 03 · 国风节庆 KV →</a>
+    </div>
   </div>
 </section>
 </body>

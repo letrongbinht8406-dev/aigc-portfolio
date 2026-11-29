@@ -102,7 +102,6 @@
         '<div class="tool-head"><h4><span class="ico">' + esc(t.icon || "") + "</span>" + esc(t.title) + "</h4>" +
         '<span class="lv">' + esc(t.level || "") + "</span></div>" +
         '<div class="tool-list">' + chips + "</div>" +
-        '<div class="bar"><i data-pct="' + (t.level_pct || 0) + '"></i></div>' +
         "</article>";
     }).join(""));
   }
@@ -260,29 +259,16 @@
     setTimeout(function () {
       if (document.querySelector(".reveal.in")) return;
       items.forEach(function (n) { n.classList.add("in"); });
-      animateBars();
     }, 1600);
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
         if (en.isIntersecting) {
           en.target.classList.add("in");
           io.unobserve(en.target);
-          animateBars();
         }
       });
     }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
     items.forEach(function (n) { io.observe(n); });
-  }
-
-  function animateBars() {
-    Array.prototype.forEach.call(document.querySelectorAll(".bar i"), function (b) {
-      if (b.dataset.done) return;
-      var pct = parseInt(b.dataset.pct || "0", 10);
-      var card = b.closest(".tool-card");
-      if (card && !card.classList.contains("in")) return;
-      b.dataset.done = "1";
-      b.style.width = Math.max(0, Math.min(100, pct)) + "%";
-    });
   }
 
   function initLightbox() {
