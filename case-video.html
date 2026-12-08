@@ -4,6 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI 视频作品集 · 变形修复与模型选型 ｜ 葛雪峰 AIGC 作品集</title>
+<meta name="description" content="AI 视频案例：雨夜跑车 TVC 三版迭代（背景崩 / 手崩 / 凑合可用），含模型选型、ControlNet 锁结构与局部重绘修复路径。">
+<meta property="og:title" content="AI 视频作品集 · 变形修复与模型选型 ｜ 葛雪峰 AIGC 作品集">
+<meta property="og:description" content="AI 视频案例：雨夜跑车 TVC 三版迭代（背景崩 / 手崩 / 凑合可用），含模型选型、ControlNet 锁结构与局部重绘修复路径。">
+<meta property="og:image" content="https://letrongbinht8406-dev.github.io/zuopinji/assets/video/car_tvc_sof_poster.jpg">
 <link rel="stylesheet" href="assets/styles.css">
 <style>
 .v-hero{padding:130px 0 70px;background:radial-gradient(900px 480px at 15% 10%,rgba(47,191,160,.14),transparent 60%),radial-gradient(800px 400px at 80% 30%,rgba(164,91,218,.14),transparent 60%),#08090d;border-bottom:1px solid var(--line)}
@@ -71,9 +75,9 @@
     <h2>三版对照：从崩坏到可用</h2>
     <p class="v-lead">三版都是同一句提示词起点：雨夜霓虹街道，蓝色跑车（SOF 涂装）低角度掠过，镜头跟随。差异来自控制手段，而不是运气。</p>
     <div class="cmp3">
-      <figure><img src="assets/video/car_v1_bgbreak_poster.jpg" alt=""><figcaption><b>V1 · 背景崩</b>车身稳定但街景建筑被拉扯变形，霓虹招牌扭曲成色块。问题：运动幅度过大 + 无结构约束。</figcaption></figure>
-      <figure><img src="assets/video/car_v2_handbreak_poster.jpg" alt=""><figcaption><b>V2 · 手崩</b>背景改善，但车体局部（轮毂、前脸）开始畸变。问题：换模型后细节保持力不足。</figcaption></figure>
-      <figure><img src="assets/video/car_tvc_sof_poster.jpg" alt=""><figcaption><b>V3 · 凑合可用</b>车身结构稳定、街景可信，SOF 涂装清晰。方案：降运动幅度 + ControlNet 锁结构 + 局部重绘。</figcaption></figure>
+      <figure><img src="assets/video/car_v1_bgbreak_poster.jpg" alt="雨夜跑车 TVC V1 画面：背景街景建筑被拉扯变形"><figcaption><b>V1 · 背景崩</b>车身稳定但街景建筑被拉扯变形，霓虹招牌扭曲成色块。问题：运动幅度过大 + 无结构约束。</figcaption></figure>
+      <figure><img src="assets/video/car_v2_handbreak_poster.jpg" alt="雨夜跑车 TVC V2 画面：轮毂与前脸局部畸变"><figcaption><b>V2 · 手崩</b>背景改善，但车体局部（轮毂、前脸）开始畸变。问题：换模型后细节保持力不足。</figcaption></figure>
+      <figure><img src="assets/video/car_tvc_sof_poster.jpg" alt="雨夜跑车 TVC V3 画面：车身结构稳定、SOF 涂装清晰"><figcaption><b>V3 · 凑合可用</b>车身结构稳定、街景可信，SOF 涂装清晰。方案：降运动幅度 + ControlNet 锁结构 + 局部重绘。</figcaption></figure>
     </div>
     <table class="fix-table">
       <tr><th>版本</th><th>模型 / 参数</th><th>失败点</th><th>修复动作</th></tr>
