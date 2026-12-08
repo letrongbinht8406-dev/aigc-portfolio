@@ -97,8 +97,8 @@ window.PORTFOLIO = {
       items: ["ComfyUI 复杂工作流", "ControlNet", "LoRA 训练与权重控制", "Wan 2.1 InfiniteTalk 口型驱动", "提示词工程"]
     },
     {
-      icon: "🖌️", title: "后期精修与视觉叙事", level: "ADVANCED",
-      items: ["Photoshop 精修合成", "AE", "PR", "MiniMax H3", "即梦 Seedance 2.5", "IndexTTS2 情感配音"]
+      icon: "🖌️", title: "后期精修与短视频成片", level: "ADVANCED",
+      items: ["Photoshop 精修合成", "Illustrator 矢量与版式", "AE", "PR", "剪映成片", "MiniMax H3 文生视频 / 图生视频", "即梦 Seedance 2.5", "IndexTTS2 情感配音"]
     },
     {
       icon: "🤖", title: "文本与大模型", level: "DAILY",
@@ -302,6 +302,21 @@ window.PORTFOLIO = {
       num: "03", title: "配色与光影控制",
       desc: "把「感觉」拆成可复用的参数。",
       points: ["情绪定调 → 色相 / 明度 / 纯度推导", "光照词 + 氛围词分轨控制", "PS 分层补光与调色收尾"]
+    },
+    {
+      num: "04", title: "电商视觉与详情页",
+      desc: "从产品母版到成套详情页，文字与数据 100% 可控。",
+      points: ["产品母版定稿 → 全套以母版为参考出图", "HTML / CSS 精确排版做详情长图", "主图 / 活动页 / 卖点数据卡"]
+    },
+    {
+      num: "05", title: "AI 短视频与数字人",
+      desc: "分镜到成片一条链路，口型与配音可控。",
+      points: ["分镜脚本 → 出图 → 图生视频", "音频驱动口型 + 本地情感配音", "剪映成片与音画同步客观验收"]
+    },
+    {
+      num: "06", title: "品牌视觉成套交付",
+      desc: "从品牌调性到成套物料，统一视觉语言。",
+      points: ["品牌调性拆解 → 主视觉 → 延展物料", "同一母题多版式延展（KV / 海报 / 长图）", "跨图一致性与色彩管理"]
     }
   ],
 
