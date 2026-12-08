@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>白菜 · 数字人口播流水线 ｜ 葛雪峰 AIGC 作品集</title>
+<link rel="stylesheet" href="assets/styles.css">
+<style>
+.v-hero{padding:130px 0 70px;background:radial-gradient(900px 480px at 15% 10%,rgba(47,191,160,.14),transparent 60%),radial-gradient(800px 400px at 80% 30%,rgba(164,91,218,.14),transparent 60%),#08090d;border-bottom:1px solid var(--line)}
+.v-back{display:inline-flex;gap:8px;align-items:center;color:var(--muted);font-size:13px;text-decoration:none;margin-bottom:34px}
+.v-back:hover{color:var(--text)}
+.v-kick{font-size:12px;letter-spacing:.28em;color:var(--accent-3);text-transform:uppercase;margin-bottom:18px}
+.v-hero h1{font-size:clamp(34px,5vw,60px);line-height:1.12;margin:0 0 20px;font-weight:800}
+.v-hero h1 em{font-style:normal;background:linear-gradient(100deg,var(--accent-3),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.v-sub{font-size:16px;color:var(--muted);max-width:780px;line-height:1.8;margin:0 0 36px}
+.v-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:900px}
+.v-meta div{padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.025)}
+.v-meta b{display:block;font-size:11px;letter-spacing:.18em;color:var(--accent-3);margin-bottom:9px}
+.v-meta span{font-size:14px;color:#c9cfde;line-height:1.6}
+.v-sec{padding:74px 0}
+.v-sec.alt{background:#0b0d13;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.v-h{font-size:11.5px;letter-spacing:.24em;color:var(--accent-3);margin-bottom:14px}
+.v-sec h2{font-size:clamp(22px,3vw,34px);margin:0 0 14px}
+.v-lead{color:var(--muted);font-size:14.5px;line-height:1.85;max-width:880px;margin:0 0 34px}
+.fig3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.fig3 figure{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#05060a}
+.fig3 img{width:100%;display:block;aspect-ratio:1/1;object-fit:contain;background:#05060a}
+.fig3 figcaption{padding:14px 16px;font-size:13px;color:#c2c8d8;line-height:1.6}
+.fig3 figcaption b{display:block;color:var(--accent-3);font-size:11.5px;letter-spacing:.1em;margin-bottom:6px}
+.fix-table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:24px}
+.fix-table th,.fix-table td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;line-height:1.6}
+.fix-table th{color:var(--accent-3);font-weight:500;white-space:nowrap}
+.fix-table td{color:#b9c0d0}
+.vv{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:900px}
+.vv .card{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel)}
+.vv video{width:100%;display:block;aspect-ratio:768/1008;object-fit:cover;background:#000}
+.vv .cap{padding:14px 16px}
+.vv b{display:block;font-size:14px;color:#e2e6ef;margin-bottom:6px}
+.vv span{font-size:12px;color:var(--muted);line-height:1.6}
+.note{margin-top:26px;padding:18px 20px;border:1px solid var(--line);border-left:3px solid var(--accent-3);border-radius:12px;background:rgba(255,255,255,.02);color:#b9c0d0;font-size:13.5px;line-height:1.8;max-width:880px}
+.q{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.q div{padding:24px 18px;text-align:center;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.q b{display:block;font-size:30px;color:var(--accent-3);margin-bottom:6px}
+.q span{font-size:12.5px;color:var(--muted)}
+.tagline{display:inline-block;padding:7px 14px;border:1px solid var(--line-strong);border-radius:999px;font-size:11.5px;letter-spacing:.14em;color:var(--muted)}
+@media(max-width:980px){.fig3,.vv,.q{grid-template-columns:repeat(2,1fr)}.v-meta{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:720px){.fig3,.vv,.q,.v-meta{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<section class="v-hero">
+  <div class="container">
+    <a class="v-back" href="index.html#cases">← 返回作品集</a>
+    <div class="v-kick">CASE STUDY 07 / DIGITAL HUMAN · LoRA · LIPSYNC</div>
+    <h1>白菜 · 数字人口播流水线<br><em>自训 LoRA + 口型驱动 + 客观 QC</em></h1>
+    <p class="v-sub">从零搭一条带货口播流水线：先用自训角色 LoRA 把同一个主播锁住，再让音频驱动口型生成三段接力口播，最后用可复现的量化检验判断「口型到底对不对」——不是看着像就算过。</p>
+    <div class="v-meta">
+      <div><b>主线 / THREAD</b><span>同一位主播三段接力口播，17.1s / 20.1s / 18.4s，竖屏 768×1008 · 25fps</span></div>
+      <div><b>模型 / MODELS</b><span>Qwen-Image-2.1（LoRA 训练）· Wan 2.1 InfiniteTalk（口型）· IndexTTS2 / edge-tts（配音）</span></div>
+      <div><b>日期 / DATE</b><span>2026-11 至 2026-12 ｜ 个人项目 · 流水线验证</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="v-sec">
+  <div class="container">
+    <div class="v-h">01 / CONSISTENCY</div>
+    <h2>先把人锁住：角色 LoRA + 形象锚点卡</h2>
+    <p class="v-lead">数字人最容易翻车的是「每张都像她，但每张都不是她」。做法是先训角色 LoRA，再写形象锚点卡把固定层与变化层分开，出图逐张对照核验，通过了才进视频环节。</p>
+    <div class="fig3">
+      <figure><img src="assets/baicai/jiugongge.jpg" alt="同一角色九宫格多视角一致性"><figcaption><b>九宫格 · 9 视角</b>同一角色在不同机位与姿态下的一致性验证——不是换人，是同一个人换角度。</figcaption></figure>
+      <figure><img src="assets/baicai/toudai_wear.jpg" alt="佩戴头戴式耳机的主播"><figcaption><b>佩戴 · 耳机产品</b>头戴式耳机与针织衫属于固定层，任何机位都必须保持同一形态与材质。</figcaption></figure>
+      <figure><img src="assets/baicai/bg_a.jpg" alt="直播背景场景"><figcaption><b>场景 · 直播背景</b>同光位同色调的暖调室内背景，跨图不跳色，段与段之间才接得上。</figcaption></figure>
+    </div>
+    <table class="fix-table">
+      <tr><th>环节</th><th>做法</th><th>验收</th></tr>
+      <tr><td>角色 LoRA</td><td>Qwen-Image-2.1 DiT，rank16，2000 步，触发词「白菜数字人」</td><td>权重 83.9 MB；测试图 2160×2880 逐张过</td></tr>
+      <tr><td>形象锚点卡</td><td>固定层：脸型 / 发型 / 耳机 / 针织衫；变化层：机位 / 光线 / 表情</td><td>每张出图对照锚点卡核验，不合格重出</td></tr>
+      <tr><td>场景与道具</td><td>直播背景 2 张、耳机静物与佩戴 2 张</td><td>同光位同色调，避免跨图跳色</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="v-sec alt">
+  <div class="container">
+    <div class="v-h">02 / FINAL CUT</div>
+    <h2>三段接力口播成片</h2>
+    <p class="v-lead">口型由音频驱动，画面是同一位主播，段与段同光同景，可直接拼成一条 55.6 秒的竖屏口播。</p>
+    <div class="vv">
+      <div class="card"><video src="assets/baicai/seg1.mp4" poster="assets/baicai/seg1_poster.jpg" controls preload="metadata"></video><div class="cap"><b>SEG 01 · 开场</b><span>17.1s · 768×1008 · 25fps</span></div></div>
+      <div class="card"><video src="assets/baicai/seg2.mp4" poster="assets/baicai/seg2_poster.jpg" controls preload="metadata"></video><div class="cap"><b>SEG 02 · 佩戴体验</b><span>20.1s · 768×1008 · 25fps</span></div></div>
+      <div class="card"><video src="assets/baicai/seg3.mp4" poster="assets/baicai/seg3_poster.jpg" controls preload="metadata"></video><div class="cap"><b>SEG 03 · 收尾</b><span>18.4s · 768×1008 · 25fps</span></div></div>
+    </div>
+    <div class="note">配音说明：成片当前使用 edge-tts 女声；本地 IndexTTS2 音色克隆 + 情绪向量已完成试听与选型。口型由音频驱动，换配音只需重渲，不需要改工作流。</div>
+  </div>
+</section>
+
+<section class="v-sec">
+  <div class="container">
+    <div class="v-h">03 / QC</div>
+    <h2>口型同步怎么判：置换检验</h2>
+    <p class="v-lead">「看着像对上了」不能当验收。先试了滞后扫描这把尺子，注入已知偏移后测出的斜率是反的（k = −4.98），判定不可信；改用置换检验——把音频循环移位造出零分布，看零滞后相关是否显著。</p>
+    <div class="fig3" style="grid-template-columns:1fr;max-width:900px">
+      <figure><img src="assets/baicai/qc_seam.jpg" alt="分段渲染接缝与曝光核验"><figcaption><b>接缝与曝光核验</b>长视频按块渲染，逐块核验亮度与接缝：块均亮度 154–157，接缝亮度比 ×0.73–×1.81，嘴部检出率 100%。</figcaption></figure>
+    </div>
+    <table class="fix-table">
+      <tr><th>样本</th><th>零滞后相关 r</th><th>p 值</th><th>z</th><th>结论</th></tr>
+      <tr><td>SEG 01</td><td>+0.199</td><td>0.0005</td><td>+2.80</td><td>显著</td></tr>
+      <tr><td>SEG 02</td><td>+0.272</td><td>0.0005</td><td>+3.01</td><td>显著</td></tr>
+      <tr><td>SEG 03</td><td>+0.215</td><td>0.0080</td><td>+2.75</td><td>显著</td></tr>
+      <tr><td>对照（旧版，口型未由音频驱动）</td><td>+0.059</td><td>0.247</td><td>—</td><td>不显著</td></tr>
+    </table>
+    <div class="note">方法：MediaPipe 人脸关键点提取嘴部开合度曲线，与音频包络做零滞后相关；零分布由音频循环移位生成。三段均 p &lt; 0.01，对照组不显著——同步是测出来的，不是看出来的。</div>
+  </div>
+</section>
+
+<section class="v-sec alt">
+  <div class="container">
+    <div class="v-h">04 / QUANTIFIED</div>
+    <h2>量化指标</h2>
+    <div class="q">
+      <div><b>3 段</b><span>接力口播成片</span></div>
+      <div><b>55.6s</b><span>三段总时长</span></div>
+      <div><b>9 视角</b><span>角色一致性验证</span></div>
+      <div><b>p&lt;0.01</b><span>口型同步显著性</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="v-sec">
+  <div class="container">
+    <a class="v-back" href="index.html#cases">← 返回作品集</a>
+    <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:18px">
+      <a class="tagline" href="case-curation.html">← CASE 06 · 美术性复筛</a>
+      <a class="tagline" href="case-lumia.html" style="margin-left:auto;color:var(--text);border-color:var(--line-strong)">CASE 01 · LUMIA 详情页全案 →</a>
+    </div>
+  </div>
+</section>
+</body>
+</html>

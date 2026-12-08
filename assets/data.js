@@ -1,6 +1,6 @@
 /* ============================================================
  * data.js —— 葛雪峰 · AIGC 视觉设计师 作品集「内容层」
- * 四个能力板块 + 六条案例线；板块五（AI 动态视觉）、板块六（LoRA）因缺少真实产出已下线。
+ * 四个能力板块 + 七条案例线（含「白菜 · 数字人口播流水线」）。
  * ============================================================ */
 window.PORTFOLIO = {
 
@@ -24,7 +24,7 @@ window.PORTFOLIO = {
 
   /* ---------- 2. Hero 数据 ---------- */
   stats: [
-    { num: "4",    label: "能力板块 · 6 条案例线" },
+    { num: "4",    label: "能力板块 · 7 条案例线" },
     { num: "7年+", label: "视觉设计经验" },
     { num: "3年+", label: "AIGC 生产链路" }
   ],
@@ -36,6 +36,7 @@ window.PORTFOLIO = {
     "ComfyUI 工作流",
     "游戏视觉落地",
     "AI 视频",
+    "数字人与一致性",
     "详情页全案"
   ],
 
@@ -75,6 +76,13 @@ window.PORTFOLIO = {
       title: "ComfyUI · CUDA 显存不足排障实录",
       note: "真实报错 → 定位 KSampler → 切换 sdxl_turbo + 降权 → 重跑成功。不是套模板，是能拆节点重跑的流程记录",
       tag: "WORKFLOW"
+    },
+    {
+      type: "image",
+      src: "assets/baicai/seg1_poster.jpg",
+      title: "白菜 · 数字人口播流水线",
+      note: "自训角色 LoRA 锁脸 + 音频驱动口型 + 置换检验判同步：三段接力口播 55.6s，竖屏 768×1008",
+      tag: "DIGITAL HUMAN"
     }
   ],
 
@@ -86,11 +94,11 @@ window.PORTFOLIO = {
     },
     {
       icon: "🧩", title: "工作流与控制", level: "CORE",
-      items: ["ComfyUI 复杂工作流", "ControlNet", "LoRA 调用与权重控制", "提示词工程"]
+      items: ["ComfyUI 复杂工作流", "ControlNet", "LoRA 训练与权重控制", "Wan 2.1 InfiniteTalk 口型驱动", "提示词工程"]
     },
     {
       icon: "🖌️", title: "后期精修与视觉叙事", level: "ADVANCED",
-      items: ["Photoshop 精修合成", "AE", "PR", "MiniMax H3", "即梦 Seedance 2.5"]
+      items: ["Photoshop 精修合成", "AE", "PR", "MiniMax H3", "即梦 Seedance 2.5", "IndexTTS2 情感配音"]
     },
     {
       icon: "🤖", title: "文本与大模型", level: "DAILY",
@@ -235,6 +243,15 @@ window.PORTFOLIO = {
       cover: "assets/inspiration/secondpass/eyrove2-038-rv-jimeng-e15fcb3ddd4edf.webp",
       href: "case-curation.html",
       tags: ["二次精选", "美术性复筛", "14 类目"]
+    },
+    {
+      num: "07",
+      kicker: "DIGITAL HUMAN · LoRA · LIPSYNC",
+      title: "白菜 · 数字人口播流水线",
+      desc: "自训 Qwen-Image-2.1 角色 LoRA 锁定同一主播，再用 Wan 2.1 InfiniteTalk 音频驱动口型出三段接力口播（55.6s，竖屏 768×1008）；口型同步用 MediaPipe 关键点 + 置换检验做客观验收。",
+      cover: "assets/baicai/jiugongge.jpg",
+      href: "case-baicai.html",
+      tags: ["自训 LoRA", "口型驱动", "客观 QC"]
     }
   ],
 
@@ -279,7 +296,7 @@ window.PORTFOLIO = {
     {
       num: "02", title: "ComfyUI 工作流搭建",
       desc: "把单张创作变成可复用的流水线。",
-      points: ["多模型对比评测工作流", "LoRA 调用 + ControlNet 批量出图", "节点排障与参数模板化"]
+      points: ["多模型对比评测工作流", "LoRA 训练 + ControlNet 批量出图", "角色 LoRA 与数字人口型驱动", "节点排障与参数模板化"]
     },
     {
       num: "03", title: "配色与光影控制",
