@@ -9,7 +9,7 @@ window.PORTFOLIO = {
     name: "葛雪峰",
     nameEn: "GE XUEFENG",
     role: "AIGC 视觉设计师",
-    tagline: "游戏活动视觉 × ComfyUI<br><span class=\"grad\">从需求到成套交付</span>",
+    tagline: "AIGC 视觉设计 · 品牌 / 电商 / 短视频<br><span class=\"grad\">从需求到成套交付</span>",
     sub: "7 年+ 视觉设计 · 3 年+ AIGC 生产链路。公司第一批 AIGC 工具落地推动者，独立完成从 ComfyUI 工作流搭建、提示词工程到 Photoshop 精修合成的完整链路——把「会生成」做成「能交付」，也把视觉叙事与镜头语言做成可复用的方法。",
     avatar: "assets/img/avatar.svg",
     aboutTitle: "从工作流搭建到 PS 精修，一条链路走完",
@@ -98,7 +98,7 @@ window.PORTFOLIO = {
     },
     {
       icon: "🖌️", title: "后期精修与短视频成片", level: "ADVANCED",
-      items: ["Photoshop 精修合成", "Illustrator 矢量与版式", "AE", "PR", "剪映成片", "MiniMax H3 文生视频 / 图生视频", "即梦 Seedance 2.5", "IndexTTS2 情感配音"]
+      items: ["Photoshop 精修合成", "Illustrator 矢量与版式", "剪映成片", "MiniMax H3 文生视频 / 图生视频", "即梦 Seedance 2.5", "IndexTTS2 情感配音"]
     },
     {
       icon: "🤖", title: "文本与大模型", level: "DAILY",
