@@ -1,0 +1,89 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>posters</title><style>
+*{margin:0;padding:0;box-sizing:border-box}body{background:#111}
+.poster{display:none;position:relative;width:1086px;height:1448px;overflow:hidden;font-family:'Microsoft YaHei','PingFang SC',sans-serif}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.layer{position:absolute;inset:0}
+.kick{font-size:15px;letter-spacing:.34em;font-weight:700}
+.micro{font-size:12px;letter-spacing:.2em;line-height:1.8}
+.bar{display:flex;gap:3px}.bar i{display:block;width:2px;height:22px;background:currentColor;opacity:.8}
+/* P1 米白时尚 */
+.p1 .big{position:absolute;left:250px;bottom:170px;font-size:172px;line-height:.9;font-weight:900;letter-spacing:-.03em;color:#111;z-index:3;text-shadow:0 0 22px rgba(255,255,255,.35)}
+.p1 .big span{display:block}
+.p1 .kick{position:absolute;left:52px;top:64px;color:#222}
+.p1 .micro{position:absolute;right:52px;top:64px;text-align:right;color:#444}
+.p1 .side{position:absolute;right:46px;top:46%;writing-mode:vertical-rl;font-size:13px;letter-spacing:.32em;color:#333}
+.p1 .foot{position:absolute;left:52px;bottom:46px;color:#333}
+.p1 .bar{position:absolute;right:52px;bottom:46px;color:#222}
+/* P2 红黑白 */
+.p2 .mag{position:absolute;left:0;right:0;top:94px;text-align:center;font-family:'Times New Roman',Georgia,serif;font-size:170px;font-weight:700;letter-spacing:.1em;color:#d21f2c;z-index:3}
+.p2 .kick{position:absolute;left:54px;top:52px;color:#111}
+.p2 .right{position:absolute;right:54px;top:54px;color:#555}
+.p2 .sub{position:absolute;left:54px;top:330px;font-family:Georgia,serif;font-style:italic;font-size:26px;color:#222}
+.p2 .ghost{position:absolute;right:40px;bottom:120px;font-size:118px;font-weight:900;color:rgba(210,31,44,.16);z-index:2}
+.p2 .bottom{position:absolute;left:0;right:0;bottom:56px;text-align:center;font-size:15px;letter-spacing:.42em;color:#111;background:rgba(255,255,255,.82);padding:12px 0}
+/* P3 服装 */
+.p3 .big{position:absolute;left:48px;top:80px;font-size:116px;line-height:.95;font-weight:900;color:#2e3a2b;z-index:3}
+.p3 .big span{display:block}
+.p3 .red{position:absolute;right:52px;top:96px;width:120px;height:8px;background:#c0392b}
+.p3 .micro{position:absolute;left:52px;top:420px;color:#3c4638}
+.p3 .foot{position:absolute;left:52px;bottom:52px;color:#2e3a2b}
+.p3 .num{position:absolute;right:52px;bottom:40px;font-family:Georgia,serif;font-size:64px;color:#6a745f}
+/* P4 男模 */
+.p4 .big{position:absolute;left:56px;top:120px;font-size:104px;line-height:1.02;font-weight:900;color:#2a2b2d;z-index:3}
+.p4 .big span{display:block}
+.p4 .kick{position:absolute;left:58px;top:60px;color:#2a2b2d}
+.p4 .foot{position:absolute;left:58px;bottom:54px;color:#444}
+.p4 .side{position:absolute;right:48px;top:50%;writing-mode:vertical-rl;font-size:12px;letter-spacing:.3em;color:#555}
+/* P5 酒店 */
+.p5 .brand{position:absolute;left:0;right:0;top:70px;text-align:center;font-size:15px;letter-spacing:.5em;color:#e8d9b8}
+.p5 .hand{position:absolute;left:0;right:0;top:170px;text-align:center;font-family:'KaiTi','STKaiti',serif;font-size:104px;color:#f2e4c4;letter-spacing:.06em}
+.p5 .en{position:absolute;left:0;right:0;top:300px;text-align:center;font-family:Georgia,serif;font-style:italic;font-size:22px;letter-spacing:.18em;color:#d8c49b}
+.p5 .price{position:absolute;left:0;right:0;top:390px;text-align:center;font-size:58px;font-weight:800;color:#e9c877}
+.p5 .note{position:absolute;left:0;right:0;bottom:48px;text-align:center;font-size:12px;line-height:1.9;letter-spacing:.1em;color:#c3b391}
+/* P6 餐饮 */
+.p6 .kick{position:absolute;left:56px;top:64px;color:#fff8e8}
+.p6 .cn{position:absolute;left:52px;top:150px;font-size:76px;font-weight:900;color:#fff6e4;letter-spacing:.04em;line-height:1.1}
+.p6 .call{position:absolute;left:50px;bottom:260px;font-family:'KaiTi','STKaiti',serif;font-size:190px;color:#fff2d6;line-height:1;z-index:3}
+.p6 .en{position:absolute;left:56px;bottom:206px;font-family:Georgia,serif;font-style:italic;font-size:18px;letter-spacing:.12em;color:#f6e2bd}
+.p6 .foot{position:absolute;left:56px;bottom:52px;color:#f0dcb6}
+.p6 .bar{position:absolute;right:54px;bottom:52px;color:#f6e2bd}
+.p6 .line2{position:absolute;left:56px;top:620px;color:#fff3d8;font-size:30px;letter-spacing:.14em;text-shadow:0 2px 12px rgba(0,0,0,.75),0 0 4px rgba(0,0,0,.9)}
+</style></head><body class="p1">
+<div class="poster p1"><img class="bg" src="p1_fashion_beige.jpg"><div class="layer">
+<div class="kick">01 / EDITORIAL — CONFIDENCE LOOKS GOOD ON YOU.</div>
+<div class="micro" style="right:52px;top:64px;text-align:right;position:absolute;color:#444">WEAR YOUR STORY.<br>STYLE · COMFORT · CONFIDENCE</div>
+<div class="side" style="position:absolute;right:46px;top:46%;writing-mode:vertical-rl;font-size:13px;letter-spacing:.32em;color:#333">MORE THAN CLOTHES</div>
+<div class="big"><span>OWN</span><span>YOUR</span><span>VIBE</span></div>
+<div class="foot" style="position:absolute;left:52px;bottom:46px;color:#333">AIGC-四月 · 视觉设计 / 2026</div><div class="bar" style="position:absolute;right:52px;bottom:46px;color:#222"><i></i><i></i><i></i><i></i><i></i></div>
+</div></div>
+<div class="poster p2"><img class="bg" src="P2.jpg"><div class="layer">
+<div class="kick">BOYNE DOOHEE</div><div class="right" style="position:absolute;right:54px;top:54px;color:#555;font-size:12px;letter-spacing:.2em">@STUDIO / 2026</div>
+<div class="mag">THE EDIT</div><div class="ghost">VIBE</div>
+<div class="sub">Minimal shape. Maximum impact.</div>
+<div class="bottom">MORE THAN CLOTHES · OWN YOUR VIBE</div>
+</div></div>
+<div class="poster p3"><img class="bg" src="p3_apparel_cream.jpg"><div class="layer">
+<div class="big"><span>NEW</span><span>SEASON</span></div><div class="red"></div>
+<div class="micro">SHARP. SUBTLE.<br>UNAPOLOGETIC.</div>
+<div class="foot">THE NEW ESSENTIALS · 2026 AUTUMN</div><div class="num">03</div>
+</div></div>
+<div class="poster p4"><img class="bg" src="P4.jpg"><div class="layer">
+<div class="kick">MINIMAL / SERIES 04</div>
+<div class="big"><span>STYLE</span><span>IS A</span><span>LANGUAGE</span></div>
+<div class="foot">OWN YOUR VIBE · WEAR YOUR STORY</div><div class="side">MORE THAN CLOTHES</div>
+</div></div>
+<div class="poster p5"><img class="bg" src="P5.jpg"><div class="layer">
+<div class="brand">MOONLIT MIXOLOGY · 夏夜浅酌</div>
+<div class="hand">月夜浅酌</div>
+<div class="en">Summer nights, poured slowly.</div>
+<div class="price">¥48 / 杯</div>
+<div class="note">以下饮品含有酒精，不适合未成年人饮用<br>孕妇、酒精过敏者及驾车者慎用 · 09:00–23:30</div>
+</div></div>
+<div class="poster p6"><img class="bg" src="P6.jpg"><div class="layer">
+<div class="kick">鲜辣新 · SUMMER LIMITED</div>
+<div class="cn">鲜辣，才是<br>夏日本来的味道</div>
+<div class="call">涮味</div>
+<div class="line2">Fresh and spicy — the authentic taste of summer.</div>
+<div class="foot">Summer · 涮味 · AIGC-四月</div><div class="bar"><i></i><i></i><i></i></div>
+</div></div>
+</body></html>

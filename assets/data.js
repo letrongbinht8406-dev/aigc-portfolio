@@ -252,6 +252,15 @@ window.PORTFOLIO = {
       cover: "assets/baicai/jiugongge.jpg",
       href: "case-baicai.html",
       tags: ["自训 LoRA", "口型驱动", "客观 QC"]
+    },
+    {
+      num: "08",
+      kicker: "COMMERCIAL POSTER · TYPOGRAPHY & MOOD",
+      title: "商业海报 · 氛围与字体",
+      desc: "6 张竖版商业海报，覆盖人物时尚、服装促销、酒店暗调与餐饮暖铜。AI 只出氛围底图，文字 0 张由 AI 生成、全部用 HTML/CSS 精确排版：穿插遮挡、三层字级、暗调留黑，逐张经本地多模态模型四问验收。",
+      cover: "assets/posters/final_p1.png",
+      href: "case-posters.html",
+      tags: ["穿插遮挡", "三层字级", "0 张 AI 出字"]
     }
   ],
 
