@@ -449,7 +449,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--muted-2)
 
 /* ===== 打印 / PDF 留档：避免卡片与图版被分页切断 ===== */
 @media print{
-  .case-card,.work,.tool-card,.svc,.stat,.work-gal-item,figure,.cmp > *{
+  .case-card,.work,.tool-card,.svc,.stat,.work-gal-item,figure,.cmp > *,.rule{
     break-inside:avoid;page-break-inside:avoid;
   }
   h1,h2,h3,h4,.case-h,.g-h,.work-kicker,.case-kicker{

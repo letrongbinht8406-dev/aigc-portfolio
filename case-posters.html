@@ -27,27 +27,28 @@
 .p-sec h2{font-size:clamp(22px,3vw,34px);margin:0 0 14px}
 .p-lead{color:var(--muted);font-size:14.5px;line-height:1.85;max-width:900px;margin:0 0 34px}
 .p-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.p-grid figure{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel)}
+.p-grid figure{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel);break-inside:avoid;page-break-inside:avoid}
 .p-grid img{width:100%;display:block}
 .p-grid figcaption{padding:14px 16px;font-size:13px;color:#c2c8d8;line-height:1.6}
 .p-grid figcaption b{display:block;color:var(--accent-3);font-size:11.5px;letter-spacing:.1em;margin-bottom:6px}
 .rule-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-.rule{padding:22px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.rule{padding:22px;border:1px solid var(--line);border-radius:14px;background:var(--panel);break-inside:avoid;page-break-inside:avoid}
 .rule b{display:block;font-size:15px;color:var(--accent-3);margin-bottom:8px}
 .rule p{font-size:13px;color:#b9c0d0;line-height:1.75}
 table.rules{width:100%;border-collapse:collapse;font-size:13.5px}
 table.rules th,table.rules td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;line-height:1.6}
 table.rules th{color:var(--accent-3);font-weight:500;white-space:nowrap}
 table.rules td{color:#b9c0d0}
+.p-foot{padding:36px 0 56px;border-top:1px solid var(--line);color:var(--muted-2);font-size:12.5px}
+.p-foot .container{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
 @media(max-width:760px){.p-meta,.p-grid,.rule-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.p-grid,.rule-grid,.p-meta{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<header class="site-header"></header>
 
 <section class="p-hero">
-  <div class="wrap">
+  <div class="container">
     <a class="p-back" href="index.html">← 返回作品集首页</a>
     <div class="p-kick">COMMERCIAL POSTER · TYPOGRAPHY &amp; MOOD</div>
     <h1>商业海报 · <em>氛围与字体</em></h1>
@@ -62,7 +63,7 @@ table.rules td{color:#b9c0d0}
 </section>
 
 <section class="p-sec">
-  <div class="wrap">
+  <div class="container">
     <div class="p-h">01 / 六张成片</div>
     <h2>同一套方法，跨四个类目</h2>
     <p class="p-lead">每张先用 AI 生成无字的氛围底图（留好版式空间），再用 HTML/CSS 叠三层文字：巨型主标 / 衬线副标 / 小字信息。文字与人物做前后穿插，让静止画面有空间感——这正是商业海报与「模板货」的分界线。</p>
@@ -78,7 +79,7 @@ table.rules td{color:#b9c0d0}
 </section>
 
 <section class="p-sec alt">
-  <div class="wrap">
+  <div class="container">
     <div class="p-h">02 / 设计规则</div>
     <h2>从参考里提炼的五条可执行规律</h2>
     <p class="p-lead">对一组商业海报参考逐张拆解后，把共同视觉语言固化成规则；这张系列就是按规则逐条落地、再用本地多模态模型逐张验收的结果。</p>
@@ -94,7 +95,7 @@ table.rules td{color:#b9c0d0}
 </section>
 
 <section class="p-sec">
-  <div class="wrap">
+  <div class="container">
     <div class="p-h">03 / 制作流程</div>
     <h2>可复现的四步链路</h2>
     <table class="rules">
@@ -107,8 +108,11 @@ table.rules td{color:#b9c0d0}
   </div>
 </section>
 
-<footer class="site-footer"></footer>
-<script src="assets/data.js"></script>
-<script src="assets/main.js"></script>
+<footer class="p-foot">
+  <div class="container">
+    <a class="p-back" style="margin:0" href="index.html">← 返回作品集首页</a>
+    <span class="mono">GE XUEFENG · AIGC VISUAL DESIGNER · PORTFOLIO</span>
+  </div>
+</footer>
 </body>
 </html>
