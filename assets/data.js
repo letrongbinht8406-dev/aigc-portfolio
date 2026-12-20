@@ -1,6 +1,7 @@
 /* ============================================================
  * data.js —— 葛雪峰 · AIGC 视觉设计师 作品集「内容层」
- * 四个能力板块 + 八条案例线（含「白菜 · 数字人口播流水线」「商业海报 · 氛围与字体」）。
+ * 四个能力板块 + 九条案例线（含「白菜 · 数字人口播流水线」「商业海报 · 氛围与字体」
+ * 「菠萝啤卡点广告 · 50 秒五幕叙事」）。
  * ============================================================ */
 window.PORTFOLIO = {
 
@@ -24,7 +25,7 @@ window.PORTFOLIO = {
 
   /* ---------- 2. Hero 数据 ---------- */
   stats: [
-    { num: "4",    label: "能力板块 · 8 条案例线" },
+    { num: "4",    label: "能力板块 · 9 条案例线" },
     { num: "7年+", label: "视觉设计经验" },
     { num: "3年+", label: "AIGC 生产链路" }
   ],
@@ -90,6 +91,13 @@ window.PORTFOLIO = {
       title: "商业海报 · 氛围与字体",
       note: "6 张竖版海报跨时尚 / 服装 / 酒店 / 餐饮：AI 只出氛围底图，0 张 AI 出字，全部 HTML/CSS 精确排版",
       tag: "POSTER"
+    },
+    {
+      type: "image",
+      src: "assets/pineapple/pineapple_50s_poster.jpg",
+      title: "菠萝啤卡点广告 · 50s 五幕",
+      note: "50.0s 竖版广告：暗室→城市巨罐→河谷→南极→喝一口→定格。五幕单镜头连续运动、硬切方向对齐，逐段独立质检",
+      tag: "AI VIDEO"
     }
   ],
 
@@ -268,6 +276,15 @@ window.PORTFOLIO = {
       cover: "assets/posters/final_p1.png",
       href: "case-posters.html",
       tags: ["穿插遮挡", "三层字级", "0 张 AI 出字"]
+    },
+    {
+      num: "09",
+      kicker: "COMMERCIAL AD · 50s BEAT-SYNC NARRATIVE",
+      title: "菠萝啤卡点广告 · 50 秒五幕叙事",
+      desc: "50.0s 竖版卡点广告：暗室低音炮→城市巨罐→金色河谷→南极企鹅→手接罐喝一口→产品定格。五幕各走一条连续镜头运动，段间硬切且运动方向对齐；MiniMax H3 Ref2VA 生成、ffmpeg 硬切混音，逐段独立质检。另附 21s 九镜版（每镜 2.333s = 128BPM 的 5 拍）。",
+      cover: "assets/pineapple/pineapple_50s_poster.jpg",
+      href: "case-pineapple.html",
+      tags: ["五幕叙事", "运动方向对齐", "逐段 QC"]
     }
   ],
 
@@ -327,7 +344,7 @@ window.PORTFOLIO = {
     {
       num: "05", title: "AI 短视频与数字人",
       desc: "分镜到成片一条链路，口型与配音可控。",
-      points: ["分镜脚本 → 出图 → 图生视频", "音频驱动口型 + 本地情感配音", "剪映成片与音画同步客观验收"]
+      points: ["分镜脚本 → 出图 → 图生视频", "50s 五幕卡点广告：连续运动 + 硬切方向对齐 + 逐段 QC", "音频驱动口型 + 本地情感配音", "剪映成片与音画同步客观验收"]
     },
     {
       num: "06", title: "品牌视觉成套交付",
