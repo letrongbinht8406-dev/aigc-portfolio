@@ -25,7 +25,7 @@ window.PORTFOLIO = {
 
   /* ---------- 2. Hero 数据 ---------- */
   stats: [
-    { num: "4",    label: "能力板块 · 10 条案例线" },
+    { num: "4",    label: "能力板块 · 11 条案例线" },
     { num: "7年+", label: "视觉设计经验" },
     { num: "3年+", label: "AIGC 生产链路" }
   ],
@@ -294,6 +294,15 @@ window.PORTFOLIO = {
       cover: "assets/storage/storage_hero.png",
       href: "case-storage.html",
       tags: ["详情页全案", "白底洗图", "母版法一致性"]
+    },
+    {
+      num: "11",
+      kicker: "COLOR SYSTEM POSTERS",
+      title: "同一题材 · 四套配色海报",
+      desc: "同一片山水月色走四套配色——冷冽蓝 / 暖金 / 莫兰迪灰 / 高饱和紫黄，各出一张完整商业海报。先定情绪再推色相明度纯度，AI 出无字底图，标题/副标/文案/色卡全部 HTML/CSS 精确排版。含配色推导、字体系统、网格系统与可复现配方。",
+      cover: "assets/img/poster-color-cold.png",
+      href: "case-palette.html",
+      tags: ["配色海报", "色彩系统", "HTML 排版"]
     }
   ],
 
