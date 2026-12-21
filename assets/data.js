@@ -25,7 +25,7 @@ window.PORTFOLIO = {
 
   /* ---------- 2. Hero 数据 ---------- */
   stats: [
-    { num: "4",    label: "能力板块 · 12 条案例线" },
+    { num: "4",    label: "能力板块 · 11 条案例线" },
     { num: "7年+", label: "视觉设计经验" },
     { num: "3年+", label: "AIGC 生产链路" }
   ],
@@ -123,26 +123,25 @@ window.PORTFOLIO = {
 
   /* ---------- 5. 精选作品（四个能力板块） ---------- */
   works: [
-    {
-      cover: "assets/img/poster-color-cold.png",
-      kicker: "COLOR",
-      title: "同一题材 · 四套配色海报",
-      desc: "同一题材场景（山、月、水面）走四套配色，各出一张完整海报：冷冽蓝调 / 暖金剧场 / 莫兰迪灰 / 高饱和游戏风。每套对应一类游戏气质——配色不是感觉，是先定情绪再推色相、明度、纯度。",
-      tags: ["配色海报", "色彩构成", "Midjourney", "HTML 排版"],
-      process: [
-        ["基调", "先定情绪：科技冷 / 史诗暖 / 文艺灰 / 竞技艳"],
-        ["推导", "按明度 / 纯度 / 色相结构推导主色与辅色"],
-        ["生成", "同题材无字底图分别出图，色彩关键词与氛围词双轨"],
-        ["排版", "HTML/CSS 精确排大字标题、副标、情绪标签与色卡条，文字 100% 可控"]
-      ],
-      gallery: [
-        { img: "assets/img/poster-color-cold.png",    cap: "深蓝序曲 · 冷冽蓝调 / 科技克苏鲁" },
-        { img: "assets/img/poster-color-gold.png",    cap: "鎏金史诗 · 暖金剧场 / 史诗国风" },
-        { img: "assets/img/poster-color-morandi.png", cap: "雾灰诗篇 · 莫兰迪灰 / 文艺策略" },
-        { img: "assets/img/poster-color-game.png",    cap: "霓虹竞技 · 高饱和 / 二次元竞技" }
-      ],
-      note: "方法论来自环境设计专业的色彩构成训练——先定基调与情绪，再按明度 / 纯度 / 色相推导整套配色。四张是同一题材下四种配色判断的海报化呈现：图像只负责质感底图，标题、副标、色卡条全部 HTML/CSS 精确排版，文字与 hex 100% 可控。",
-    },
+      {
+        cover: "assets/posters_rework/rework-escape.png",
+        kicker: "POSTER REWORK",
+        title: "海报复刻 · 三种风格",
+        desc: "从美学库 39 张版式海报参考里精选 3 张，复刻中式极简 / 超现实大字 / 趣味手写三种风格——不做像素级临摹，保留设计手法、重画画面，证明排版能力可迁移。",
+        tags: ["海报复刻", "版式拆解", "HTML 排版", "三种字体系统"],
+        process: [
+          ["拆解", "39 张美学库参考 → 精选 3 张，各提取 3–4 个可复用手法"],
+          ["生成", "AI 出无字底图，提示词写死文字预留区位置与比例"],
+          ["排版", "三套独立模板：楷体竖排书法 / 衬线大字压图 / 手写体分栏"],
+          ["出图", "Playwright 逐张截图，视觉核验文字准确、无重叠、不压主体"]
+        ],
+        gallery: [
+          { img: "assets/posters_rework/rework-zen.png",    cap: "诸事皆顺 · 中式极简：竖排书法 + 朱红印章 + 光影留白" },
+          { img: "assets/posters_rework/rework-escape.png", cap: "ESCAPE · 超现实大字：超大衬线压图 + 竖排副标" },
+          { img: "assets/posters_rework/rework-cat.png",    cap: "Don't touch my phone · 趣味手写：手写体 + 分栏竖排" }
+        ],
+        note: "复刻的第一步不是打开模型，而是把参考图拆成可复用的设计手法。三张分别覆盖中式留白与竖排、英文大字压图层级、手写字体与装饰分寸——文字全部 HTML/CSS 精确排版，0 张 AI 出字。",
+      },
     {
       cover: "assets/img/work-light.jpg",
       kicker: "LIGHTING",
@@ -297,15 +296,6 @@ window.PORTFOLIO = {
     },
     {
       num: "11",
-      kicker: "COLOR SYSTEM POSTERS",
-      title: "同一题材 · 四套配色海报",
-      desc: "同一片山水月色走四套配色——冷冽蓝 / 暖金 / 莫兰迪灰 / 高饱和紫黄，各出一张完整商业海报。先定情绪再推色相明度纯度，AI 出无字底图，标题/副标/文案/色卡全部 HTML/CSS 精确排版。含配色推导、字体系统、网格系统与可复现配方。",
-      cover: "assets/img/poster-color-cold.png",
-      href: "case-palette.html",
-      tags: ["配色海报", "色彩系统", "HTML 排版"]
-    },
-    {
-      num: "12",
       kicker: "POSTER REWORK · THREE STYLES",
       title: "海报复刻 · 三种风格",
       desc: "从美学库 39 张版式海报参考里精选 3 张，复刻中式极简 / 超现实大字 / 趣味手写三种风格：参考拆解→手法提取→AI 出无字底图→HTML/CSS 精确排字。不做像素级临摹，保留手法重画画面，证明排版能力可迁移。",
@@ -317,9 +307,8 @@ window.PORTFOLIO = {
 
   /* ---------- 6. 作品片段 ---------- */
   snippets: [
-    { img: "assets/img/snip-cold.jpg",     cap: "冷冽蓝调 · 科技 / 克苏鲁" },
-    { img: "assets/img/snip-game.jpg",     cap: "高饱和游戏风 · 二次元竞技" },
-    { img: "assets/img/snip-morandi.jpg",  cap: "莫兰迪灰 · 文艺 / 策略" },
+    { img: "assets/posters_rework/rework-zen.png",    cap: "诸事皆顺 · 中式极简竖排" },
+    { img: "assets/posters_rework/rework-cat.png",    cap: "Don't touch my phone · 趣味手写" },
     { img: "assets/img/snip-bluehour.jpg", cap: "蓝调时刻 · 城市灯光" },
     { img: "assets/img/snip-popup.jpg",    cap: "活动弹窗 · 花火祭" },
     { img: "assets/img/g2-morning.jpg",    cap: "清晨柔光 · 同场景五时段" },
