@@ -124,24 +124,24 @@ window.PORTFOLIO = {
   /* ---------- 5. 精选作品（四个能力板块） ---------- */
   works: [
     {
-      cover: "assets/img/work-palette.jpg",
+      cover: "assets/img/poster-color-cold.png",
       kicker: "COLOR",
-      title: "同一题材 · 四套配色方向",
-      desc: "同一题材场景（山、月、水面）走四套配色：冷冽蓝调 / 暖金剧场 / 莫兰迪灰 / 高饱和游戏风。每套对应一类游戏气质——配色不是感觉，是先定情绪再推色相、明度、纯度。",
-      tags: ["色彩构成", "配色方向", "Midjourney", "PS 调色"],
+      title: "同一题材 · 四套配色海报",
+      desc: "同一题材场景（山、月、水面）走四套配色，各出一张完整海报：冷冽蓝调 / 暖金剧场 / 莫兰迪灰 / 高饱和游戏风。每套对应一类游戏气质——配色不是感觉，是先定情绪再推色相、明度、纯度。",
+      tags: ["配色海报", "色彩构成", "Midjourney", "HTML 排版"],
       process: [
         ["基调", "先定情绪：科技冷 / 史诗暖 / 文艺灰 / 竞技艳"],
         ["推导", "按明度 / 纯度 / 色相结构推导主色与辅色"],
-        ["生成", "同题材分别出图，色彩关键词与氛围词双轨"],
-        ["分析", "每套配色给出适合的游戏类型与风险"]
+        ["生成", "同题材无字底图分别出图，色彩关键词与氛围词双轨"],
+        ["排版", "HTML/CSS 精确排大字标题、副标、情绪标签与色卡条，文字 100% 可控"]
       ],
       gallery: [
-        { img: "assets/img/snip-cold.jpg",  cap: "冷冽蓝调 · 科技 / 克苏鲁" },
-        { img: "assets/img/g1-gold.jpg",    cap: "暖金剧场 · 史诗 / 国风" },
-        { img: "assets/img/snip-morandi.jpg", cap: "莫兰迪灰 · 文艺 / 策略" },
-        { img: "assets/img/snip-game.jpg",  cap: "高饱和 · 二次元 / 竞技" }
+        { img: "assets/img/poster-color-cold.png",    cap: "深蓝序曲 · 冷冽蓝调 / 科技克苏鲁" },
+        { img: "assets/img/poster-color-gold.png",    cap: "鎏金史诗 · 暖金剧场 / 史诗国风" },
+        { img: "assets/img/poster-color-morandi.png", cap: "雾灰诗篇 · 莫兰迪灰 / 文艺策略" },
+        { img: "assets/img/poster-color-game.png",    cap: "霓虹竞技 · 高饱和 / 二次元竞技" }
       ],
-      note: "方法论来自环境设计专业的色彩构成训练——先定基调与情绪，再按明度 / 纯度 / 色相推导整套配色。四张不是「同一张图改色」，是同一题材下四种配色判断的并排比较。"
+      note: "方法论来自环境设计专业的色彩构成训练——先定基调与情绪，再按明度 / 纯度 / 色相推导整套配色。四张是同一题材下四种配色判断的海报化呈现：图像只负责质感底图，标题、副标、色卡条全部 HTML/CSS 精确排版，文字与 hex 100% 可控。",
     },
     {
       cover: "assets/img/work-light.jpg",
