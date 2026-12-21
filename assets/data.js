@@ -95,8 +95,8 @@ window.PORTFOLIO = {
     {
       type: "image",
       src: "assets/pineapple/pineapple_50s_poster.jpg",
-      title: "菠萝啤卡点广告 · 50s 五幕",
-      note: "50.0s 竖版广告：暗室→城市巨罐→河谷→南极→喝一口→定格。五幕单镜头连续运动、硬切方向对齐，逐段独立质检",
+      title: "菠萝啤卡点广告 · 五幕叙事",
+      note: "48.7s 竖版广告（1080×1920 / 30fps）：暗室→城市巨罐→河谷→南极→喝一口→定格。五幕单镜头连续运动、硬切方向对齐，逐段独立质检",
       tag: "AI VIDEO"
     }
   ],
@@ -113,7 +113,7 @@ window.PORTFOLIO = {
     },
     {
       icon: "🖌️", title: "后期精修与短视频成片", level: "ADVANCED",
-      items: ["Photoshop 精修合成", "Illustrator 矢量与版式", "剪映成片", "MiniMax H3 文生视频 / 图生视频", "即梦 Seedance 2.5", "IndexTTS2 情感配音"]
+      items: ["Photoshop 精修合成", "Illustrator 矢量与版式", "剪映成片", "MiniMax H3 文生视频 / 图生视频", "即梦 Seedance 2.5", "IndexTTS2 情感配音", "ffmpeg 硬切与分层混音"]
     },
     {
       icon: "🤖", title: "文本与大模型", level: "DAILY",
@@ -279,9 +279,9 @@ window.PORTFOLIO = {
     },
     {
       num: "09",
-      kicker: "COMMERCIAL AD · 50s BEAT-SYNC NARRATIVE",
-      title: "菠萝啤卡点广告 · 50 秒五幕叙事",
-      desc: "50.0s 竖版卡点广告：暗室低音炮→城市巨罐→金色河谷→南极企鹅→手接罐喝一口→产品定格。五幕各走一条连续镜头运动，段间硬切且运动方向对齐；MiniMax H3 Ref2VA 生成、ffmpeg 硬切混音，逐段独立质检。另附 21s 九镜版（每镜 2.333s = 128BPM 的 5 拍）。",
+      kicker: "COMMERCIAL AD · FIVE-ACT BEAT-SYNC NARRATIVE",
+      title: "菠萝啤卡点广告 · 五幕叙事",
+      desc: "48.7s 竖版卡点广告（1080×1920 / 30fps 精剪定稿）：暗室低音炮→城市巨罐→金色河谷→南极企鹅→手接罐喝一口→产品定格。五幕各走一条连续镜头运动，段间硬切且运动方向对齐；MiniMax H3 Ref2VA + Pika Flex 6 步生成、ffmpeg 硬切混音，逐段独立质检。另附 21s 九镜版（每镜 2.333s = 128BPM 的 5 拍）。",
       cover: "assets/pineapple/pineapple_50s_poster.jpg",
       href: "case-pineapple.html",
       tags: ["五幕叙事", "运动方向对齐", "逐段 QC"]
