@@ -25,7 +25,7 @@ window.PORTFOLIO = {
 
   /* ---------- 2. Hero 数据 ---------- */
   stats: [
-    { num: "4",    label: "能力板块 · 11 条案例线" },
+    { num: "4",    label: "能力板块 · 12 条案例线" },
     { num: "7年+", label: "视觉设计经验" },
     { num: "3年+", label: "AIGC 生产链路" }
   ],
@@ -303,6 +303,15 @@ window.PORTFOLIO = {
       cover: "assets/img/poster-color-cold.png",
       href: "case-palette.html",
       tags: ["配色海报", "色彩系统", "HTML 排版"]
+    },
+    {
+      num: "12",
+      kicker: "POSTER REWORK · THREE STYLES",
+      title: "海报复刻 · 三种风格",
+      desc: "从美学库 39 张版式海报参考里精选 3 张，复刻中式极简 / 超现实大字 / 趣味手写三种风格：参考拆解→手法提取→AI 出无字底图→HTML/CSS 精确排字。不做像素级临摹，保留手法重画画面，证明排版能力可迁移。",
+      cover: "assets/posters_rework/rework-escape.png",
+      href: "case-posters-rework.html",
+      tags: ["海报复刻", "版式拆解", "三种风格"]
     }
   ],
 

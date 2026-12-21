@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海报纸质复刻 · 三种风格 ｜ 葛雪峰 AIGC 作品集</title>
+<meta name="description" content="从美学库 39 张版式海报参考里挑 3 张设计手法最强的，复刻中式极简 / 超现实大字 / 趣味手写三种风格：AI 出无字底图，HTML/CSS 精确排字，手法可迁移。">
+<meta property="og:title" content="海报复刻 · 三种风格 ｜ 葛雪峰 AIGC 作品集">
+<meta property="og:description" content="参考拆解 → 手法提取 → 手法迁移 → HTML 排版实现：中式极简 / 超现实大字 / 趣味手写三张完整海报。">
+<meta property="og:image" content="https://letrongbinht8406-dev.github.io/zuopinji/assets/posters_rework/rework-escape.png">
+<link rel="stylesheet" href="assets/styles.css">
+<style>
+  :root{--rw-bg:#F2EFEA;--rw-card:#FBF9F5;--rw-ink:#2E2A24;--rw-accent:#B5764A;--rw-line:#DFD8CD}
+  .case-hero{padding:130px 0 70px;background:radial-gradient(900px 460px at 18% 6%,rgba(181,118,74,.14),transparent 60%),radial-gradient(700px 380px at 84% 42%,rgba(90,110,130,.10),transparent 60%),#EDE8E0;border-bottom:1px solid var(--rw-line);color:var(--rw-ink)}
+  .case-back{display:inline-flex;align-items:center;gap:8px;color:#8C8073;font-size:13px;text-decoration:none;margin-bottom:34px;transition:color .2s}
+  .case-back:hover{color:var(--rw-ink)}
+  .case-kicker{font-size:12px;letter-spacing:.28em;color:var(--rw-accent);text-transform:uppercase;margin-bottom:18px}
+  .case-hero h1{font-size:clamp(34px,5vw,62px);line-height:1.12;margin:0 0 20px;font-weight:800;letter-spacing:-.02em}
+  .case-hero h1 em{font-style:normal;background:linear-gradient(100deg,#B5764A,#7A8FA6);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .case-sub{font-size:16px;color:#6E6357;max-width:800px;line-height:1.8;margin:0 0 36px}
+  .case-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:900px}
+  .case-meta div{padding:18px 20px;border:1px solid var(--rw-line);border-radius:14px;background:rgba(255,255,255,.55)}
+  .case-meta b{display:block;font-size:11px;letter-spacing:.18em;color:var(--rw-accent);margin-bottom:9px}
+  .case-meta span{font-size:14px;color:#5E554A;line-height:1.6}
+  .case-sec{padding:74px 0;background:#F6F2EC}
+  .case-sec.alt{background:#EFEAE2;border-top:1px solid var(--rw-line);border-bottom:1px solid var(--rw-line)}
+  .case-h{font-size:11.5px;letter-spacing:.24em;color:var(--rw-accent);margin-bottom:14px}
+  .case-sec h2{font-size:clamp(22px,3vw,34px);margin:0 0 14px;color:var(--rw-ink)}
+  .case-lead{color:#6E6357;font-size:14.5px;line-height:1.85;max-width:880px;margin:0 0 34px}
+  .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .trio figure{margin:0;border:1px solid var(--rw-line);border-radius:14px;overflow:hidden;background:var(--rw-card);display:flex;flex-direction:column}
+  .trio img{width:100%;display:block;background:#E8E2D8}
+  .trio figcaption{padding:16px 18px;font-size:13px;color:#6E6357;line-height:1.65}
+  .trio figcaption b{color:var(--rw-accent);display:block;font-size:11px;letter-spacing:.12em;margin-bottom:6px}
+  .ref-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .refcard{padding:24px;border:1px solid var(--rw-line);border-radius:14px;background:var(--rw-card)}
+  .refcard .no{font:800 34px/1 Georgia,serif;color:var(--rw-accent);margin-bottom:12px}
+  .refcard h3{margin:0 0 12px;font-size:17px;color:var(--rw-ink)}
+  .refcard p{margin:0;font-size:13px;color:#6E6357;line-height:1.75}
+  .refcard p b{color:#4E463C}
+  .judge-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .judge{padding:22px;border:1px solid var(--rw-line);border-radius:14px;background:var(--rw-card)}
+  .judge b{display:block;color:var(--rw-accent);font-size:12px;letter-spacing:.1em;margin-bottom:10px}
+  .judge p{margin:0;font-size:13.5px;color:#6E6357;line-height:1.75}
+  .quant{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .quant div{padding:24px 18px;text-align:center;border:1px solid var(--rw-line);border-radius:14px;background:var(--rw-card)}
+  .quant b{display:block;font-size:32px;color:var(--rw-accent);margin-bottom:6px}
+  .quant span{font-size:12.5px;color:#8C8073}
+  .tagline{display:inline-block;padding:7px 14px;border:1px solid var(--rw-line);border-radius:999px;font-size:11.5px;letter-spacing:.14em;color:#8C8073;margin-bottom:18px}
+  @media(max-width:980px){.case-meta,.trio,.ref-grid,.judge-grid,.quant{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:720px){.case-meta,.trio,.ref-grid,.judge-grid,.quant{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<section class="case-hero">
+  <div class="container">
+    <a class="case-back" href="index.html#works">← 返回作品集</a>
+    <div class="case-kicker">CASE STUDY 12 / POSTER REWORK · THREE STYLES</div>
+    <h1>海报复刻 · <em>三种风格，三种手法</em></h1>
+    <p class="case-sub">从美学收集库 39 张「版式海报」参考里，挑出设计手法最强的 3 张，分别复刻中式极简 / 超现实大字 / 趣味手写三种风格。不做像素级临摹——保留设计手法、重画画面，证明手法能迁移到新主题；文字全部 HTML/CSS 精确排版，100% 可控。</p>
+    <div class="case-meta">
+      <div><b>参考来源 / SOURCE</b><span>作品集美学收集库「版式海报」39 张 → 精选 3 张</span></div>
+      <div><b>交付物 / DELIVERABLE</b><span>3 张竖版海报（1086×1448，3:4）</span></div>
+      <div><b>方法 / METHOD</b><span>参考拆解 → 手法提取 → AI 无字底图 → HTML 排字</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="case-sec">
+  <div class="container">
+    <div class="case-h">01 / DESIGN SHOW</div>
+    <h2>三张成品 · 三种排版语言</h2>
+    <p class="case-lead">同一套"AI 管画面、代码管文字"的分工，用三套完全不同的字体系统与版式骨架：中文书法竖排、英文超大衬线压图、手写体分栏竖排。三张放在一起，能看出排版风格的跨度。</p>
+    <div class="trio">
+      <figure><img src="assets/posters_rework/rework-zen.png" alt="诸事皆顺 中式极简海报"><figcaption><b>01 / 中式极简</b>竖排书法大字 + 两侧竖排小字 + 朱红印章 + 斜射光影留白。字体：楷体；配色：暖米白 + 墨褐 + 朱红。</figcaption></figure>
+      <figure><img src="assets/posters_rework/rework-escape.png" alt="ESCAPE 超现实旅行海报"><figcaption><b>02 / 超现实大字</b>超大衬线字压在画面顶部 + 左侧竖排副标 + 右下 MORE + 底部 slogan。字体：Georgia 衬线；配色：暖金 + 尘紫。</figcaption></figure>
+      <figure><img src="assets/posters_rework/rework-cat.png" alt="Don't touch my phone 趣味手写海报"><figcaption><b>03 / 趣味手写</b>手写体主标（关键词下划线）+ 右侧三列竖排禁令 + 底部口号 + 爱心装饰。字体：手写体；配色：暖灰 + 陶土粉。</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="case-sec alt">
+  <div class="container">
+    <div class="case-h">02 / REFERENCE TEARDOWN</div>
+    <h2>参考拆解 · 每张提取了什么手法</h2>
+    <p class="case-lead">复刻的第一步不是打开模型，而是把参考图拆成可复用的设计手法。每张只提取 3–4 个关键手法，其余（具体产品、具体文案）全部替换。</p>
+    <div class="ref-grid">
+      <div class="refcard">
+        <div class="no">01</div>
+        <h3>中式极简 · 参考「诸事皆顺」</h3>
+        <p><b>提取手法：</b>① 暖米白墙面 + 斜射窗影造留白；② 中央纸卡承载竖排书法大字；③ 两侧对称竖排小字做配重；④ 朱红方印章做视觉锚点。<br><b>替换：</b>墙面光影重新生成、纸卡比例按竖版重算、文案换为「顺遂无虞 / 平安喜乐」。</p>
+      </div>
+      <div class="refcard">
+        <div class="no">02</div>
+        <h3>超现实大字 · 参考「ESCAPE」</h3>
+        <p><b>提取手法：</b>① 超大衬线字压在画面顶部，字图穿插；② 左侧竖排英文副标；③ 右下角大字「MORE」做第二视觉落点；④ 底部居中 slogan 收尾。<br><b>替换：</b>主体换为悬浮火车 + 梯子穿云 + 花海，slogan 重写。</p>
+      </div>
+      <div class="refcard">
+        <div class="no">03</div>
+        <h3>趣味手写 · 参考「Don't touch my phone」</h3>
+        <p><b>提取手法：</b>① 手写体大标题 + 关键词下划线强调；② 右侧多列竖排短句（禁令式排比）；③ 底部一句口号收尾；④ 小爱心装饰点缀。<br><b>替换：</b>场景换为暖光卧室 + 门后探头猫，文案重写。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="case-sec">
+  <div class="container">
+    <div class="case-h">03 / DESIGN JUDGEMENT</div>
+    <h2>三个关键判断</h2>
+    <div class="judge-grid">
+      <div class="judge"><b>为什么复刻手法而不是临摹画面</b><p>临摹只能证明"我会照着做"，提取手法再迁移能证明"我知道为什么这么做"。面试官更在意后者——所以每张都换了画面与文案，只保留版式逻辑。</p></div>
+      <div class="judge"><b>为什么底图必须留文字区</b><p>三张提示词都写死了预留区（中央 / 顶部 / 左侧），AI 只负责质感画面，文字落点由 CSS 精确控制。这样文字永远不会压主体，也不会出现模型直出文字的糊与错字。</p></div>
+      <div class="judge"><b>为什么三张要拉开风格差距</b><p>中式极简考留白与竖排，超现实考大字压图与英文层级，趣味手写考字体气质与装饰分寸——三张覆盖三种排版能力，比三张同风格更能证明广度。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="case-sec alt">
+  <div class="container">
+    <div class="case-h">04 / QUANTITY</div>
+    <h2>量化收尾</h2>
+    <div class="quant">
+      <div><b>39 → 3</b><span>美学库版式海报筛选</span></div>
+      <div><b>3 种</b><span>排版风格（中式/超现实/手写）</span></div>
+      <div><b>1086×1448</b><span>统一竖版 3:4</span></div>
+      <div><b>0 AI 出字</b><span>文字全部 HTML/CSS 排版</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="case-sec">
+  <div class="container">
+    <span class="tagline">可复现配方 · REPRODUCIBLE</span>
+    <h2>这套复刻怎么再做一遍</h2>
+    <p class="case-lead">核心是"参考拆解四步 + AI/代码分工"：先拆手法，再写带预留区的提示词，最后用 CSS 精确排字。工程文件（参考图、提示词、排版脚本）保留在项目目录。</p>
+    <div class="ref-grid">
+      <div class="refcard">
+        <h3>第一步 · 拆参考</h3>
+        <p>把参考图拆成 3–4 个可复用手法（字体气质 / 文字位置 / 装饰元素 / 留白比例），明确哪些要保留、哪些要替换。</p>
+      </div>
+      <div class="refcard">
+        <h3>第二步 · 写提示词</h3>
+        <p>描述画面主体 + 光影 + 配色，并明确写出文字预留区的位置与比例（如"TOP 22% 保持干净"），末尾统一加 NO text / NO letters / NO watermark。</p>
+      </div>
+      <div class="refcard">
+        <h3>第三步 · 排字出图</h3>
+        <p>HTML/CSS 变量化字体与色值，一套模板对应一种风格；Playwright 逐张截图，再视觉核验文字准确、无重叠、不压主体。</p>
+      </div>
+    </div>
+  </div>
+</section>
+</body>
+</html>
