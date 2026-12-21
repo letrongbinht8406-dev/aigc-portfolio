@@ -143,24 +143,25 @@ window.PORTFOLIO = {
         note: "复刻的第一步不是打开模型，而是把参考图拆成可复用的设计手法。三张分别覆盖中式留白与竖排、英文大字压图层级、手写字体与装饰分寸——文字全部 HTML/CSS 精确排版，0 张 AI 出字。",
       },
     {
-      cover: "assets/img/work-light.jpg",
+      cover: "assets/lighting/can-five-lights-cover.jpg",
       kicker: "LIGHTING",
-      title: "同场景 · 五时辰光影控制",
-      desc: "同一场景跑通清晨柔光 / 正午硬光 / 黄昏金调 / 蓝调时刻 / 霓虹夜景 5 种光照时段。光照词 + 氛围词双轨控制，PS 后期补光收尾——光影是可以被精确指挥的。",
-      tags: ["光照词控制", "氛围词", "PS 补光"],
+      title: "同一罐装产品 · 五时辰光影控制",
+      desc: "以广氏菠萝啤罐装产品为唯一母版，原罐像素 100% 保留，跑通清晨柔光 / 正午硬光 / 黄昏金调 / 蓝调时刻 / 霓虹夜景 5 种光照环境。光照方向、阴影长度、环境反射、地面倒影随时段联动——光影是可以被精确指挥的。",
+      tags: ["产品母版", "光照词控制", "环境反射", "商业光影"],
       process: [
-        ["光照", "光照词定时段：soft morning light / golden hour / blue hour / neon"],
-        ["氛围", "haze / glow / contrast 控制空气感与画面对比"],
-        ["后期", "PS 分层补光：暗部提亮、高光压制、冷暖对比强化"]
+        ["母版", "原罐抠图 + 边缘去污（grabcut + inpaint），罐体像素 100% 保留"],
+        ["光位", "每时段写死主光方向 / 软硬 / 色温，阴影与轮廓光联动"],
+        ["环境", "罐体高光区映射环境色：黄昏吃金、蓝调吃蓝、霓虹左右双色"],
+        ["合成", "接触阴影 + 地面倒影 + 暗角，逐张核验一致性"]
       ],
       gallery: [
-        { img: "assets/img/g2-morning.jpg",  cap: "清晨柔光 · soft morning light" },
-        { img: "assets/img/g2-noon.jpg",     cap: "正午硬光 · noon harsh sunlight" },
-        { img: "assets/img/g2-dusk.jpg",     cap: "黄昏金调 · golden hour" },
-        { img: "assets/img/g2-bluehour.jpg", cap: "蓝调时刻 · blue hour" },
-        { img: "assets/img/g2-night.jpg",    cap: "霓虹夜景 · neon" }
+        { img: "assets/lighting/01_morning.png",  cap: "清晨柔光 · soft morning light：左上暖光 + 窗棂斜影" },
+        { img: "assets/lighting/02_noon.png",     cap: "正午硬光 · noon harsh sunlight：顶光 + 硬高光条纹" },
+        { img: "assets/lighting/03_dusk.png",     cap: "黄昏金调 · golden hour：低角度暖金 + 紫灰阴影" },
+        { img: "assets/lighting/04_bluehour.png", cap: "蓝调时刻 · blue hour：冷蓝顶光 + 青色轮廓" },
+        { img: "assets/lighting/05_neon.png",     cap: "霓虹夜景 · neon：左品红 / 右青双色 + 地面反光" }
       ],
-      note: "同一场景验证光影可被精确指挥：光照词定时段、氛围词控空气感，PS 分层补光收尾——五张图的色温与光位差异即控制力证明。"
+      note: "产品一致性用「原产品保留 + 环境光影合成」实现：五张是同一张罐体照片，只有环境光、阴影、反射在变——对比五张即可证明光影可控。抠图边缘用 inpaint 去污，避免背景色污染罐体轮廓。"
     },
     {
       cover: "assets/img/g3-tshoot.jpg",
@@ -311,8 +312,8 @@ window.PORTFOLIO = {
     { img: "assets/posters_rework/rework-cat.png",    cap: "Don't touch my phone · 趣味手写" },
     { img: "assets/img/snip-bluehour.jpg", cap: "蓝调时刻 · 城市灯光" },
     { img: "assets/img/snip-popup.jpg",    cap: "活动弹窗 · 花火祭" },
-    { img: "assets/img/g2-morning.jpg",    cap: "清晨柔光 · 同场景五时段" },
-    { img: "assets/img/g2-night.jpg",      cap: "霓虹夜景 · 同场景五时段" },
+    { img: "assets/lighting/01_morning.png", cap: "罐装产品 · 清晨柔光" },
+    { img: "assets/lighting/05_neon.png",    cap: "罐装产品 · 霓虹夜景" },
     { img: "assets/img/g2-dusk.jpg",       cap: "黄昏金调 · 同场景五时段" }
   ],
 
