@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classic Bear 收纳箱 · 详情页全案 ｜ 葛雪峰 AIGC 作品集</title>
+<meta name="description" content="虚构收纳箱品牌详情页全案：7 屏竖版长图，从白底洗图、淘宝主图到结构细节与真实规格，HTML/CSS 精确排版出图。">
+<meta property="og:title" content="Classic Bear 收纳箱 · 详情页全案 ｜ 葛雪峰 AIGC 作品集">
+<meta property="og:description" content="7 屏家居收纳详情页全案：白底主图 + 淘宝场景主图 + 结构特写 + 真实规格，母版法锁产品一致性。">
+<meta property="og:image" content="https://letrongbinht8406-dev.github.io/zuopinji/assets/storage/storage_hero.png">
+<link rel="stylesheet" href="assets/styles.css">
+<style>
+  :root{--sb-bg:#F7F1E8;--sb-card:#FFFBF4;--sb-ink:#4A3B2E;--sb-gold:#C08A44;--sb-gold2:#A9742E;--sb-line:#E5D8C6}
+  .case-hero{padding:130px 0 70px;background:radial-gradient(900px 460px at 22% 8%,rgba(192,138,68,.16),transparent 60%),radial-gradient(700px 380px at 82% 42%,rgba(168,183,155,.14),transparent 60%),#F3EADF;border-bottom:1px solid var(--sb-line);color:var(--sb-ink)}
+  .case-back{display:inline-flex;align-items:center;gap:8px;color:#8A7A68;font-size:13px;text-decoration:none;margin-bottom:34px;transition:color .2s}
+  .case-back:hover{color:var(--sb-ink)}
+  .case-kicker{font-size:12px;letter-spacing:.28em;color:var(--sb-gold2);text-transform:uppercase;margin-bottom:18px}
+  .case-hero h1{font-size:clamp(34px,5vw,62px);line-height:1.12;margin:0 0 20px;font-weight:800;letter-spacing:-.02em}
+  .case-hero h1 em{font-style:normal;background:linear-gradient(100deg,var(--sb-gold),var(--sb-gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .case-sub{font-size:16px;color:#7A6A58;max-width:760px;line-height:1.8;margin:0 0 36px}
+  .case-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:900px}
+  .case-meta div{padding:18px 20px;border:1px solid var(--sb-line);border-radius:14px;background:rgba(255,255,255,.5)}
+  .case-meta b{display:block;font-size:11px;letter-spacing:.18em;color:var(--sb-gold2);margin-bottom:9px}
+  .case-meta span{font-size:14px;color:#6A5B4A;line-height:1.6}
+  .case-sec{padding:74px 0;background:#FBF6EF}
+  .case-sec.alt{background:#F4EBE0;border-top:1px solid var(--sb-line);border-bottom:1px solid var(--sb-line)}
+  .case-h{font-size:11.5px;letter-spacing:.24em;color:var(--sb-gold2);margin-bottom:14px}
+  .case-sec h2{font-size:clamp(22px,3vw,34px);margin:0 0 14px;color:var(--sb-ink)}
+  .case-lead{color:#7A6A58;font-size:14.5px;line-height:1.85;max-width:860px;margin:0 0 34px}
+  .mockup-wrap{display:flex;gap:40px;align-items:flex-start;flex-wrap:wrap}
+  .phone{width:390px;flex:none;background:#F7F1E8;border:9px solid #D8C9B4;border-radius:42px;padding:12px;box-shadow:0 40px 90px rgba(120,90,50,.22),inset 0 0 0 2px #EFE4D5;position:relative}
+  .phone:before{content:"";position:absolute;top:14px;left:50%;transform:translateX(-50%);width:90px;height:20px;background:#F7F1E8;border-radius:0 0 14px 14px;z-index:2}
+  .phone-screen{height:620px;overflow-y:auto;border-radius:30px;background:#fff;scrollbar-width:thin}
+  .phone-screen img{display:block;width:100%}
+  .mockup-note{flex:1;min-width:280px}
+  .mockup-note h3{font-size:20px;margin:0 0 16px;color:var(--sb-ink)}
+  .mockup-note ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px}
+  .mockup-note li{padding:14px 16px;border-left:2px solid var(--sb-gold);background:rgba(255,255,255,.6);border-radius:0 10px 10px 0;font-size:13.5px;color:#6A5B4A;line-height:1.65}
+  .mockup-note li b{color:var(--sb-gold2);display:block;margin-bottom:4px;font-size:11.5px;letter-spacing:.12em}
+  .mod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .mod{border:1px solid var(--sb-line);border-radius:14px;overflow:hidden;background:var(--sb-card)}
+  .mod img{width:100%;height:170px;object-fit:cover;display:block;background:#fff}
+  .mod div{padding:13px 14px}
+  .mod b{display:block;color:var(--sb-gold2);font-size:11px;letter-spacing:.1em;margin-bottom:6px}
+  .mod span{font-size:13px;color:#6A5B4A;line-height:1.6}
+  .judge-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .judge{padding:22px;border:1px solid var(--sb-line);border-radius:14px;background:var(--sb-card)}
+  .judge b{display:block;color:var(--sb-gold2);font-size:12px;letter-spacing:.1em;margin-bottom:10px}
+  .judge p{margin:0;font-size:13.5px;color:#6A5B4A;line-height:1.75}
+  .quant{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .quant div{padding:24px 18px;text-align:center;border:1px solid var(--sb-line);border-radius:14px;background:var(--sb-card)}
+  .quant b{display:block;font-size:32px;color:var(--sb-gold2);margin-bottom:6px}
+  .quant span{font-size:12.5px;color:#8A7A68}
+  .tagline{display:inline-block;padding:7px 14px;border:1px solid var(--sb-line);border-radius:999px;font-size:11.5px;letter-spacing:.14em;color:#8A7A68;margin-bottom:18px}
+  @media(max-width:980px){.case-meta,.judge-grid,.quant,.mod-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:720px){.case-meta,.judge-grid,.quant,.mod-grid{grid-template-columns:1fr}.phone{width:100%}}
+</style>
+</head>
+<body>
+<section class="case-hero">
+  <div class="container">
+    <a class="case-back" href="index.html#works">← 返回作品集</a>
+    <div class="case-kicker">CASE STUDY 10 / E-COMMERCE DETAIL PAGE</div>
+    <h1>Classic Bear 收纳箱<br><em>详情页全案</em></h1>
+    <p class="case-sub">虚构家居收纳产品的详情页全案：从一张白底母版出发，用 AI 洗图做纯白底主图、母版法生成淘宝场景主图与结构特写，再以 HTML/CSS 精确排版成 7 屏超长详情长图——中文、数字与规格 100% 可控。</p>
+    <div class="case-meta">
+      <div><b>品类 / CATEGORY</b><span>家居收纳 · 带盖塑料收纳箱（100×50×80cm · PBC 材料）</span></div>
+      <div><b>日期 / DATE</b><span>2026-12 ｜ 虚构产品练习 · 无竞业风险</span></div>
+      <div><b>设计思路 / CONCEPT</b><span>温暖生活 · 亲和日常；暖米白单底色贯穿，圆润字体与生活化场景</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="case-sec">
+  <div class="container">
+    <div class="case-h">01 / DESIGN SHOW</div>
+    <h2>全案展示 · 手机 mockup</h2>
+    <p class="case-lead">参考详情页全案的呈现方式：把 7 屏长图装进手机 mockup，右侧标注每屏的设计意图。长图可在手机框内滚动查看。</p>
+    <div class="mockup-wrap">
+      <div class="phone"><div class="phone-screen"><img src="assets/storage/detail_page_790.png" alt="收纳箱详情页 7 屏长图"></div></div>
+      <div class="mockup-note">
+        <h3>这条长图在讲什么</h3>
+        <ul>
+          <li><b>第 1 屏 · 首屏定调</b>暖木场景大图 + 「把杂乱，收进温柔里」主张，3 秒抓住注意力。</li>
+          <li><b>第 2 屏 · 产品全貌</b>纯白底主图 + 带盖/圆角/印花三大识别点。</li>
+          <li><b>第 3 屏 · 结构细节</b>提手 / 搭扣 / 圆角三格特写，证明好用。</li>
+          <li><b>第 4 屏 · 印花设计</b>小熊与花朵特写 + 色板，讲设计感。</li>
+          <li><b>第 5 屏 · 使用场景</b>卧室儿童房 / 客厅桌面两格生活化场景。</li>
+          <li><b>第 6 屏 · 规格说明</b>100×50×80cm 与 PBC 材料，真实数字不编造。</li>
+          <li><b>第 7 屏 · 品牌收尾</b>Classic Bear 收尾，形成完整闭环。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="case-sec alt">
+  <div class="container">
+    <div class="case-h">02 / 7 SCREENS</div>
+    <h2>一条主线，七个详情屏</h2>
+    <p class="case-lead">模块顺序按「四层漏斗」排：认知 → 理解 → 信任 → 场景 → 购买理由。先立产品，再讲结构与设计，最后落到场景与规格。</p>
+    <div class="mod-grid">
+      <div class="mod"><img src="assets/storage/storage_hero.png" alt="首屏暖木场景主视觉"><div><b>01 首屏定调</b><span>场景大图 + 一句主张</span></div></div>
+      <div class="mod"><img src="assets/storage/storage_whitebg.png" alt="白底产品全貌"><div><b>02 产品全貌</b><span>纯白底 + 三大识别点</span></div></div>
+      <div class="mod"><img src="assets/storage/storage_handle.png" alt="提手结构特写"><div><b>03 结构细节</b><span>提手 / 搭扣 / 圆角</span></div></div>
+      <div class="mod"><img src="assets/storage/storage_master.png" alt="小熊印花特写"><div><b>04 印花设计</b><span>小熊图案 + 色板</span></div></div>
+      <div class="mod"><img src="assets/storage/storage_scene.png" alt="家居使用场景"><div><b>05 使用场景</b><span>两格生活化场景</span></div></div>
+      <div class="mod"><img src="assets/storage/storage_buckle.png" alt="搭扣结构特写"><div><b>06 结构证据</b><span>搭扣扣合细节</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="case-sec">
+  <div class="container">
+    <div class="case-h">03 / SPEC SHEET</div>
+    <h2>设计规格书</h2>
+    <table style="width:100%;border-collapse:collapse;font-size:14px;color:#6A5B4A">
+      <tr><th style="width:180px;text-align:left;padding:13px 16px;border-bottom:1px solid var(--sb-line);color:var(--sb-gold2)">产品口径</th><td style="padding:13px 16px;border-bottom:1px solid var(--sb-line)">带盖塑料收纳箱 / 100×50×80cm / PBC 材料 / Classic Bear 小熊印花</td></tr>
+      <tr><th style="text-align:left;padding:13px 16px;border-bottom:1px solid var(--sb-line);color:var(--sb-gold2)">交付物</th><td style="padding:13px 16px;border-bottom:1px solid var(--sb-line)">7 屏竖版详情长图（790×6190）+ 6 张产品/场景素材 + 案例展示页</td></tr>
+      <tr><th style="text-align:left;padding:13px 16px;border-bottom:1px solid var(--sb-line);color:var(--sb-gold2)">主色系</th><td style="padding:13px 16px;border-bottom:1px solid var(--sb-line)">暖米白 #F7F1E8 / #F2E8DA，暖棕字 #4A3B2E，香槟金强调 #C08A44</td></tr>
+      <tr><th style="text-align:left;padding:13px 16px;border-bottom:1px solid var(--sb-line);color:var(--sb-gold2)">图像生成</th><td style="padding:13px 16px;border-bottom:1px solid var(--sb-line)">arena.ai Max 路由，母版法锁产品一致性；白底图用 PIL 洗图保真</td></tr>
+      <tr><th style="text-align:left;padding:13px 16px;border-bottom:1px solid var(--sb-line);color:var(--sb-gold2)">排版实现</th><td style="padding:13px 16px;border-bottom:1px solid var(--sb-line)">HTML + CSS 精确排版，Playwright 整页截图出长图，中文与数字 100% 可控</td></tr>
+      <tr><th style="text-align:left;padding:13px 16px;color:var(--sb-gold2)">事实边界</th><td style="padding:13px 16px">尺寸与材质为提供资料；图像为 AI 生成示意，不冒充实物摄影、不编认证销量</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="case-sec alt">
+  <div class="container">
+    <div class="case-h">04 / DESIGN JUDGEMENT</div>
+    <h2>设计判断，不是抽卡</h2>
+    <div class="judge-grid">
+      <div class="judge"><b>为什么白底图用洗图不用 AI 重画</b><p>产品白底图最忌重画导致箱体、印花漂移。从原始母版用 PIL 抠图去倒影、纯白底、居中放大，做到产品像素级保真——这是淘宝白底主图的硬要求。</p></div>
+      <div class="judge"><b>为什么调性从"高端克制"改"温暖生活"</b><p>产品是小熊印花的亲子家居收纳箱，暖萌平价属性。硬套高端克制会违和。改走暖米白底、柔和光、圆润字体，让视觉貼品类，而不是套模板。</p></div>
+      <div class="judge"><b>为什么文字卡走 HTML 不走模型</b><p>模型直出版式卡是"通用模板脸"，中文与数字易糊。改为单图 + HTML/CSS 精确排版：图像负责质感，代码负责字阶与网格，规格数字 100% 准确可验收。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="case-sec">
+  <div class="container">
+    <div class="case-h">05 / REPRODUCIBLE RECIPE</div>
+    <h2>可复现配方</h2>
+    <p class="case-lead">母版法一致性锁定：先把产品可见特征写具体，再把跨镜不变条件固定，最后用排除项强制单一主体。</p>
+    <div style="background:#FFFBF4;border:1px solid var(--sb-line);border-radius:14px;padding:20px 24px;margin-bottom:14px">
+      <h3 style="font-size:14px;color:var(--sb-gold2);margin-bottom:10px">① SPEC（主体描述）</h3>
+      <pre style="white-space:pre-wrap;font-size:12.5px;line-height:1.8;color:#6A5B4A">米白暖象牙色塑料收纳箱，带铰链盖，顶面内嵌提手凹槽，侧边搭扣，正面两只卡通小熊印花配小花。箱体占画面约 70%，居中，暖米白背景，柔和窗光，自然接触阴影。</pre>
+    </div>
+    <div style="background:#FFFBF4;border:1px solid var(--sb-line);border-radius:14px;padding:20px 24px;margin-bottom:14px">
+      <h3 style="font-size:14px;color:var(--sb-gold2);margin-bottom:10px">② 固定约束（每图复用）</h3>
+      <pre style="white-space:pre-wrap;font-size:12.5px;line-height:1.8;color:#6A5B4A">以白底主图为参考图传入，指令写死"产品严格与参考图一致，箱体/盖/提手/搭扣/小熊印花不重画、不改色"。统一左上柔光、统一暖色温、统一 1:1 构图。</pre>
+    </div>
+    <div style="background:#FFFBF4;border:1px solid var(--sb-line);border-radius:14px;padding:20px 24px">
+      <h3 style="font-size:14px;color:var(--sb-gold2);margin-bottom:10px">③ 排除项清单</h3>
+      <pre style="white-space:pre-wrap;font-size:12.5px;line-height:1.8;color:#6A5B4A">画面无文字、无字母、无 logo、无水印、无价格标签；无多余箱体或重复搭扣；无杂乱背景；产品结构不崩坏变形。</pre>
+    </div>
+  </div>
+</section>
+
+<section class="case-sec alt">
+  <div class="container">
+    <div class="case-h">06 / QUANTIFIED</div>
+    <h2>量化指标</h2>
+    <div class="quant">
+      <div><b>7 屏</b><span>竖版详情长图</span></div>
+      <div><b>790×6190</b><span>成品长图尺寸</span></div>
+      <div><b>6 张</b><span>产品与场景素材</span></div>
+      <div><b>100%</b><span>中文与数字准确</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="case-sec">
+  <div class="container">
+    <a class="case-back" href="index.html#cases">← 返回作品集</a>
+    <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:18px">
+      <a class="tagline" href="case-lumia.html" style="margin-left:auto;color:var(--sb-ink);border-color:var(--sb-line)">NEXT · CASE 01 LUMIA 详情页全案 →</a>
+    </div>
+  </div>
+</section>
+</body>
+</html>

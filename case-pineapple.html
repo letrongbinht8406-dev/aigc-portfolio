@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>菠萝啤卡点广告 · 50s 五幕叙事 ｜ 葛雪峰 AIGC 作品集</title>
-<meta name="description" content="50 秒竖版卡点广告：暗室低音炮→城市巨罐→金色河谷→南极企鹅→手接罐喝一口→产品定格。MiniMax H3 图生视频 + ffmpeg 硬切分镜，逐段独立质检。">
-<meta property="og:title" content="菠萝啤卡点广告 · 50s 五幕叙事 ｜ 葛雪峰 AIGC 作品集">
-<meta property="og:description" content="50 秒竖版卡点广告，五幕单镜头连续运动 + 硬切转场，MiniMax H3 图生视频 + ffmpeg 剪辑混音。">
+<title>菠萝啤卡点广告 · 五幕叙事 ｜ 葛雪峰 AIGC 作品集</title>
+<meta name="description" content="48.7 秒竖版卡点广告：暗室低音炮→城市巨罐→金色河谷→南极企鹅→手接罐喝一口→产品定格。MiniMax H3 Ref2VA + Pika Flex 6 步生成，ffmpeg 硬切分镜与分层混音，逐段独立质检。">
+<meta property="og:title" content="菠萝啤卡点广告 · 五幕叙事 ｜ 葛雪峰 AIGC 作品集">
+<meta property="og:description" content="48.7 秒竖版卡点广告（1080×1920 / 30fps），五幕单镜头连续运动 + 硬切转场，MiniMax H3 Ref2VA + ffmpeg 剪辑混音。">
 <meta property="og:image" content="https://letrongbinht8406-dev.github.io/zuopinji/assets/pineapple/pineapple_50s_poster.jpg">
 <link rel="stylesheet" href="assets/styles.css">
 <style>
@@ -29,8 +29,8 @@
 .player{max-width:430px;margin:0 auto;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#05060a}
 .player video{display:block;width:100%;background:#000}
 .player .cap{padding:14px 18px;font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-.shot{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel)}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.shot{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel);break-inside:avoid;page-break-inside:avoid}
 .shot img{width:100%;display:block;aspect-ratio:9/16;object-fit:cover;background:#000}
 .shot div{padding:14px 16px}
 .shot b{display:block;color:var(--accent-3);font-size:11.5px;letter-spacing:.1em;margin-bottom:6px}
@@ -40,13 +40,15 @@ table.rules th,table.rules td{padding:12px 14px;border-bottom:1px solid var(--li
 table.rules th{color:var(--accent-3);font-weight:500;white-space:nowrap}
 table.rules td{color:#b9c0d0}
 .q{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.q div{padding:24px 18px;text-align:center;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.q div{padding:24px 18px;text-align:center;border:1px solid var(--line);border-radius:14px;background:var(--panel);break-inside:avoid;page-break-inside:avoid}
 .q b{display:block;font-size:26px;color:var(--accent-3);margin-bottom:6px}
 .q span{font-size:12.5px;color:var(--muted)}
+.player-pair{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:900px;margin:0 auto}
+.player-pair .player{max-width:none;width:100%}
 .p-foot{padding:36px 0 56px;border-top:1px solid var(--line);color:var(--muted-2);font-size:12.5px}
 .p-foot .container{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
-@media(max-width:760px){.p-meta,.shots{grid-template-columns:1fr 1fr}}
-@media(max-width:520px){.p-meta,.shots,.q{grid-template-columns:1fr}}
+@media(max-width:760px){.p-meta,.shots,.player-pair{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.p-meta,.shots,.q,.player-pair{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -54,13 +56,13 @@ table.rules td{color:#b9c0d0}
 <section class="p-hero">
   <div class="container">
     <a class="p-back" href="index.html">← 返回作品集首页</a>
-    <div class="p-kick">COMMERCIAL AD · 50s BEAT-SYNC NARRATIVE</div>
-    <h1>菠萝啤卡点广告 · <em>50 秒五幕叙事</em></h1>
-    <p class="p-sub">一支从分镜到成片全程独立完成的竖版广告：五幕各走一条连续运动，靠镜头自身的推进 / 甩动 / 跟随完成画面变化，段间硬切且运动方向对齐。产品跨五幕保持同一支罐体，全片只在末幕出现一只手与下半张脸。</p>
+    <div class="p-kick">COMMERCIAL AD · FIVE-ACT BEAT-SYNC NARRATIVE</div>
+    <h1>菠萝啤卡点广告 · <em>五幕叙事</em></h1>
+    <p class="p-sub">一支从分镜到成片全程独立完成的竖版广告（原 50s 粗剪经精剪定稿为 48.7s 合格版）：五幕各走一条连续运动，靠镜头自身的推进 / 甩动 / 跟随完成画面变化，段间硬切且运动方向对齐。产品跨五幕保持同一支罐体，全片只在末幕出现一只手与下半张脸。</p>
     <div class="p-meta">
-      <div><b>成片</b><span>50.0s · 1080×1920（9:16）· 24fps</span></div>
+      <div><b>成片</b><span>48.7s · 1080×1920（9:16）· 30fps · 1461 帧</span></div>
       <div><b>叙事</b><span>五幕单镜头 + 硬切转场</span></div>
-      <div><b>生成</b><span>MiniMax H3 Ref2VA · LoRA 6 步</span></div>
+      <div><b>生成</b><span>MiniMax H3 Ref2VA · Pika Flex 6 步</span></div>
       <div><b>剪辑</b><span>ffmpeg 硬切 + 场景声/BGM 分层混音</span></div>
     </div>
   </div>
@@ -69,11 +71,17 @@ table.rules td{color:#b9c0d0}
 <section class="p-sec">
   <div class="container">
     <div class="p-h">01 / FINAL CUT</div>
-    <h2>成片 · 50 秒版</h2>
-    <p class="p-lead">128 BPM 贯穿全片，段落边界 0/10/20/30/40/50s 与音乐设计对齐。竖屏播放，建议戴耳机——每段 H3 原生场景声做前景，合成 BGM 低量铺底。</p>
-    <div class="player">
-      <video src="assets/pineapple/pineapple_ad_50s.mp4" poster="assets/pineapple/pineapple_50s_poster.jpg" controls preload="metadata">您的浏览器不支持 video 标签。</video>
-      <div class="cap"><span>50s ｜ 540×960 预览版 ｜ H.264 + faststart</span><span>按钮可播放 / 暂停</span></div>
+    <h2>成片 · 48.7 秒定稿版（附 21 秒九镜版对照）</h2>
+    <p class="p-lead">128 BPM 节奏贯穿全片，原 50s 五幕粗剪经精剪定稿为 48.7s / 30fps 合格版。竖屏播放，建议戴耳机——每段 H3 原生场景声做前景，合成 BGM 低量铺底。</p>
+    <div class="player-pair">
+      <div class="player">
+        <video src="assets/pineapple/pineapple_ad_50s.mp4" poster="assets/pineapple/pineapple_50s_poster.jpg" controls preload="metadata">您的浏览器不支持 video 标签。</video>
+        <div class="cap"><span>48.7s 合格版 ｜ 720×1280 预览版 ｜ 30fps H.264 + faststart</span><span>母版 1080×1920</span></div>
+      </div>
+      <div class="player">
+        <video src="assets/pineapple/pineapple_ad_21s.mp4" poster="assets/pineapple/pineapple_21s_poster.jpg" controls preload="metadata">您的浏览器不支持 video 标签。</video>
+        <div class="cap"><span>21.0s 九镜版对照 ｜ 540×960 预览版 ｜ 24fps H.264 + faststart</span><span>9 镜 × 2.333s</span></div>
+      </div>
     </div>
   </div>
 </section>
@@ -81,15 +89,15 @@ table.rules td{color:#b9c0d0}
 <section class="p-sec alt">
   <div class="container">
     <div class="p-h">02 / FIVE ACTS</div>
-    <h2>五幕分镜 · 单镜头连续运动</h2>
-    <p class="p-lead">每段 10 秒 / 240 帧，只走一条连续运动；段间硬切，且上一段结束的镜头运动方向 = 下一段开始的方向（第 4→5 幕反向，构成节奏转折）。</p>
+    <h2>五幕分镜 · 真实成片抽帧</h2>
+    <p class="p-lead">以下六张均直接抽自 48.7s 合格版成片（无额外修图）。五幕各走一条连续运动，段间硬切且上一段结束方向 = 下一段开始方向（第 4→5 幕反向形成节奏转折）。</p>
     <div class="shots">
-      <figure class="shot"><img src="assets/pineapple/pineapple_50s_poster.jpg" alt="第一幕：暗室低音炮上的金色菠萝啤罐" loading="lazy"><div><b>01 · 0–10s 暗室里的声音</b><span>金罐立在黑色低音炮锥盆上，随鼓点震颤、水珠跳动，镜头贴罐身持续推进，最后怼进罐壁穿入金光。</span></div></figure>
-      <figure class="shot"><img src="assets/pineapple/pineapple_21s_poster.jpg" alt="第二幕：城市广场的二十层巨罐" loading="lazy"><div><b>02 · 10–20s 二十层楼的城市</b><span>金光散开，巨罐立于城市广场；开盖喷出琥珀高压液柱，整条微型流水线随液体涌出，镜头被液柱卷入。</span></div></figure>
-      <figure class="shot"><img src="assets/pineapple/pineapple_50s_poster.jpg" alt="第三幕：黄昏金色河谷" loading="lazy"><div><b>03 · 20–30s 山谷里的金色河</b><span>液体砸进山谷化成长河，镜头贴水面低飞；罐子像鱼连续跃出，最后正面撞入水墙完成转场。</span></div></figure>
-      <figure class="shot"><img src="assets/pineapple/pineapple_21s_poster.jpg" alt="第四幕：南极企鹅围罐" loading="lazy"><div><b>04 · 30–40s 南极的意外</b><span>企鹅围罐转圈，一只啄破罐壁、高压气体侧漏；罐子被反冲弹起，前空翻升空缩成蓝天上的小金点。</span></div></figure>
-      <figure class="shot"><img src="assets/pineapple/pineapple_50s_poster.jpg" alt="第五幕：手接罐喝一口与产品定格" loading="lazy"><div><b>05 · 40–50s 一只手</b><span>小金点变大下落，一只手稳稳接住（手腕下沉），抬到唇边喝一口；最后切金色渐变背景，产品定格、冷雾卷起。</span></div></figure>
-      <figure class="shot"><img src="assets/pineapple/pineapple_21s_poster.jpg" alt="21 秒九镜版对照" loading="lazy"><div><b>附 · 21s 九镜版</b><span>同一产品的另一个剪法：9 镜 × 2.333s，每镜正好 128BPM 的 5 拍，硬切卡点更密。</span></div></figure>
+      <figure class="shot"><img src="assets/pineapple/act1_speaker.jpg" alt="第一幕：暗室低音炮上的金色菠萝啤罐" loading="lazy"><div><b>01 · 暗室里的声音（02s）</b><span>金罐立在黑色低音炮锥盆上，随鼓点震颤、水珠跳动，镜头贴罐身持续推进，最后怼进罐壁穿入金光。</span></div></figure>
+      <figure class="shot"><img src="assets/pineapple/act2_city.jpg" alt="第二幕：城市广场的二十层巨罐" loading="lazy"><div><b>02 · 二十层楼的城市（12s）</b><span>金光散开，巨罐立于城市广场；开盖喷出琥珀高压液柱，整条微型流水线随液体涌出，镜头被液柱卷入。</span></div></figure>
+      <figure class="shot"><img src="assets/pineapple/act3_river.jpg" alt="第三幕：黄昏金色河谷" loading="lazy"><div><b>03 · 山谷里的金色河（23s）</b><span>液体砸进山谷化成长河，镜头贴水面低飞；罐子像鱼连续跃出，最后正面撞入水墙完成转场。</span></div></figure>
+      <figure class="shot"><img src="assets/pineapple/act4_penguin.jpg" alt="第四幕：南极企鹅围罐啄破喷气" loading="lazy"><div><b>04 · 南极的意外（33s）</b><span>企鹅围罐转圈，一只啄破罐壁、高压气体侧漏；罐子被反冲弹起，前空翻升空缩成蓝天上的小金点。</span></div></figure>
+      <figure class="shot"><img src="assets/pineapple/act5_drink.jpg" alt="第五幕：手接罐抬到唇边" loading="lazy"><div><b>05 · 一只手（42s）</b><span>小金点变大下落，一只手稳稳接住（手腕下沉），抬到唇边喝一口，全片仅此处露手与下半张脸。</span></div></figure>
+      <figure class="shot"><img src="assets/pineapple/act5_packshot.jpg" alt="结尾：金色渐变产品定格" loading="lazy"><div><b>06 · 产品定格（47s）</b><span>切金色渐变背景，同一支罐体稳稳悬停定格，冷雾从底缘卷起完成商业收口。</span></div></figure>
     </div>
   </div>
 </section>
@@ -115,8 +123,8 @@ table.rules td{color:#b9c0d0}
     <div class="p-h">04 / QC</div>
     <h2>可核验的交付数据</h2>
     <div class="q">
-      <div><b>50.0s</b><span>成片时长 / 1200 帧</span></div>
-      <div><b>1080×1920</b><span>9:16 竖版 / 24fps</span></div>
+      <div><b>48.7s</b><span>合格版时长 / 1461 帧</span></div>
+      <div><b>1080×1920</b><span>9:16 竖版 / 30fps</span></div>
       <div><b>0</b><span>黑帧 / 空帧 / 崩坏帧</span></div>
       <div><b>5+9</b><span>五幕版 + 九镜版两套成片</span></div>
     </div>

@@ -25,7 +25,7 @@ window.PORTFOLIO = {
 
   /* ---------- 2. Hero 数据 ---------- */
   stats: [
-    { num: "4",    label: "能力板块 · 9 条案例线" },
+    { num: "4",    label: "能力板块 · 10 条案例线" },
     { num: "7年+", label: "视觉设计经验" },
     { num: "3年+", label: "AIGC 生产链路" }
   ],
@@ -285,6 +285,15 @@ window.PORTFOLIO = {
       cover: "assets/pineapple/pineapple_50s_poster.jpg",
       href: "case-pineapple.html",
       tags: ["五幕叙事", "运动方向对齐", "逐段 QC"]
+    },
+    {
+      num: "10",
+      kicker: "E-COMMERCE DETAIL PAGE · HOME STORAGE",
+      title: "Classic Bear 收纳箱 · 详情页全案",
+      desc: "虚构家居收纳产品详情页：从一张白底母版出发，PIL 洗图做纯白底主图、arena 母版法生成淘宝场景主图与结构特写，再以 HTML/CSS 精确排版成 7 屏超长详情长图（790×6190）。暖米白单主色贯穿，尺寸与材质如实标注，中文与数字 100% 可控。",
+      cover: "assets/storage/storage_hero.png",
+      href: "case-storage.html",
+      tags: ["详情页全案", "白底洗图", "母版法一致性"]
     }
   ],
 
