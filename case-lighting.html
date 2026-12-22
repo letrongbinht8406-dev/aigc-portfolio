@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>同一罐装产品 · 五时辰光影控制 ｜ 葛雪峰 AIGC 作品集</title>
+<meta name="description" content="同一张罐体照片跑五个光照时段：原罐像素 100% 保留，只重做环境光、阴影、轮廓光与倒影。含抠图去污方法与五时段光位表。">
+<meta property="og:title" content="同一罐装产品 · 五时辰光影控制 ｜ 葛雪峰 AIGC 作品集">
+<meta property="og:description" content="产品像素 100% 保留，只换光：清晨柔光 / 正午硬光 / 黄昏金调 / 蓝调时刻 / 霓虹夜景。">
+<meta property="og:image" content="https://letrongbinht8406-dev.github.io/zuopinji/assets/lighting/can-five-lights-cover.jpg">
+<link rel="stylesheet" href="assets/styles.css">
+<style>
+  :root{--lt-bg:#0E1420;--lt-card:#161F2E;--lt-ink:#F2E9D4;--lt-accent:#E8B44A;--lt-line:#263142}
+  .case-hero{padding:130px 0 70px;background:radial-gradient(900px 460px at 18% 6%,rgba(232,180,74,.16),transparent 60%),radial-gradient(700px 380px at 84% 42%,rgba(90,140,200,.14),transparent 60%),#0B111B;border-bottom:1px solid var(--lt-line);color:var(--lt-ink)}
+  .case-back{display:inline-flex;align-items:center;gap:8px;color:#93A2B5;font-size:13px;text-decoration:none;margin-bottom:34px;transition:color .2s}
+  .case-back:hover{color:var(--lt-ink)}
+  .case-kicker{font-size:12px;letter-spacing:.28em;color:var(--lt-accent);text-transform:uppercase;margin-bottom:18px}
+  .case-hero h1{font-size:clamp(34px,5vw,62px);line-height:1.12;margin:0 0 20px;font-weight:800;letter-spacing:-.02em}
+  .case-hero h1 em{font-style:normal;background:linear-gradient(100deg,#E8B44A,#C97B42);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .case-sub{font-size:16px;color:#A9B6C6;max-width:800px;line-height:1.8;margin:0 0 36px}
+  .case-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:900px}
+  .case-meta div{padding:18px 20px;border:1px solid var(--lt-line);border-radius:14px;background:rgba(255,255,255,.03)}
+  .case-meta b{display:block;font-size:11px;letter-spacing:.18em;color:var(--lt-accent);margin-bottom:9px}
+  .case-meta span{font-size:14px;color:#C4CFDD;line-height:1.6}
+  .case-sec{padding:74px 0;background:#0E1420}
+  .case-sec.alt{background:#0B111B;border-top:1px solid var(--lt-line);border-bottom:1px solid var(--lt-line)}
+  .case-h{font-size:11.5px;letter-spacing:.24em;color:var(--lt-accent);margin-bottom:14px}
+  .case-sec h2{font-size:clamp(22px,3vw,34px);margin:0 0 14px;color:var(--lt-ink)}
+  .case-lead{color:#A9B6C6;font-size:14.5px;line-height:1.85;max-width:880px;margin:0 0 34px}
+  .five{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .five figure{margin:0;border:1px solid var(--lt-line);border-radius:14px;overflow:hidden;background:#0A0F18}
+  .five figure.wide{grid-column:1/-1}
+  .five img{width:100%;display:block}
+  .five figcaption{padding:14px 18px;font-size:13px;color:#C4CFDD;line-height:1.6}
+  .five figcaption b{color:var(--lt-accent);display:block;font-size:11px;letter-spacing:.12em;margin-bottom:5px}
+  .lighttable{width:100%;border-collapse:collapse;font-size:13.5px}
+  .lighttable th,.lighttable td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--lt-line);vertical-align:top}
+  .lighttable th{font-size:11px;letter-spacing:.14em;color:var(--lt-accent);font-weight:600;white-space:nowrap}
+  .lighttable td{color:#C4CFDD;line-height:1.7}
+  .lighttable td:first-child{color:var(--lt-ink);font-weight:600;white-space:nowrap}
+  .lighttable .sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:middle;margin-right:8px;border:1px solid rgba(255,255,255,.2)}
+  .sys-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .syscard{padding:26px;border:1px solid var(--lt-line);border-radius:14px;background:var(--lt-card)}
+  .syscard h3{margin:0 0 16px;font-size:18px;color:var(--lt-ink)}
+  .syscard h3 small{font:500 11px/1 Arial;letter-spacing:.18em;color:var(--lt-accent);display:block;margin-bottom:8px}
+  .syscard ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:11px}
+  .syscard li{font-size:13.5px;color:#C4CFDD;line-height:1.7;padding-left:16px;position:relative}
+  .syscard li:before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:50%;background:var(--lt-accent)}
+  .syscard li b{color:var(--lt-ink)}
+  .syscard li s{color:#7E8C9E;text-decoration:none;display:block;margin-top:4px;font-size:12.5px}
+  .judge-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .judge{padding:22px;border:1px solid var(--lt-line);border-radius:14px;background:var(--lt-card)}
+  .judge b{display:block;color:var(--lt-accent);font-size:12px;letter-spacing:.1em;margin-bottom:10px}
+  .judge p{margin:0;font-size:13.5px;color:#C4CFDD;line-height:1.75}
+  .quant{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .quant div{padding:24px 18px;text-align:center;border:1px solid var(--lt-line);border-radius:14px;background:var(--lt-card)}
+  .quant b{display:block;font-size:32px;color:var(--lt-accent);margin-bottom:6px}
+  .quant span{font-size:12.5px;color:#93A2B5}
+  .tagline{display:inline-block;padding:7px 14px;border:1px solid var(--lt-line);border-radius:999px;font-size:11.5px;letter-spacing:.14em;color:#93A2B5;margin-bottom:18px}
+  code{font:500 12.5px/1.6 Consolas,monospace;color:#E8B44A;background:rgba(232,180,74,.08);padding:2px 6px;border-radius:4px}
+  @media(max-width:980px){.case-meta,.judge-grid,.quant{grid-template-columns:repeat(2,1fr)}.five,.sys-grid{grid-template-columns:1fr}}
+  @media(max-width:720px){.case-meta,.judge-grid,.quant{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<section class="case-hero">
+  <div class="container">
+    <a class="case-back" href="index.html#works">← 返回作品集</a>
+    <div class="case-kicker">CASE STUDY 12 / PRODUCT LIGHTING CONTROL</div>
+    <h1>同一罐装产品 · <em>五时辰光影控制</em></h1>
+    <p class="case-sub">同一张罐体照片跑五个光照时段——清晨柔光、正午硬光、黄昏金调、蓝调时刻、霓虹夜景。产品像素 100% 保留，只有环境光、阴影、轮廓光与倒影在变。核心方法：原产品保留 + 环境光影合成，比让模型重画五罐更能证明光影可控。</p>
+    <div class="case-meta">
+      <div><b>项目类型 / TYPE</b><span>产品光影控制练习 · 复用现有广告资产</span></div>
+      <div><b>交付物 / DELIVERABLE</b><span>5 张 1200×900 光影图 + 1800×600 五联封面</span></div>
+      <div><b>方法 / METHOD</b><span>grabcut 抠图 → inpaint 去污 → 五时段光位设计 → 环境反射合成</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="case-sec">
+  <div class="container">
+    <div class="case-h">01 / DESIGN SHOW</div>
+    <h2>五张成品 · 同一罐体五种光</h2>
+    <p class="case-lead">五张是同一张罐体照片，只有环境在变。对比五张即可证明「光影可控」——这是产品一致性最难的部分：模型重画会漂，合成不会。</p>
+    <div class="five">
+      <figure class="wide"><img src="assets/lighting/can-five-lights-cover.jpg" alt="五时辰光影五联对比"><figcaption><b>FIVE TIMES OF DAY</b>五联对比：同一罐体、同一机位、同一比例，只有光在变</figcaption></figure>
+      <figure><img src="assets/lighting/01_morning.png" alt="清晨柔光"><figcaption><b>01 / 清晨柔光</b>左上暖光 + 窗棂斜影，阴影向右下柔和延伸</figcaption></figure>
+      <figure><img src="assets/lighting/02_noon.png" alt="正午硬光"><figcaption><b>02 / 正午硬光</b>顶光 + 左侧硬高光条纹，阴影短而实</figcaption></figure>
+      <figure><img src="assets/lighting/03_dusk.png" alt="黄昏金调"><figcaption><b>03 / 黄昏金调</b>左侧低角度暖金 + 右侧紫灰阴影，长阴影</figcaption></figure>
+      <figure><img src="assets/lighting/04_bluehour.png" alt="蓝调时刻"><figcaption><b>04 / 蓝调时刻</b>冷蓝顶光 + 青色轮廓光，背景光斑</figcaption></figure>
+      <figure><img src="assets/lighting/05_neon.png" alt="霓虹夜景"><figcaption><b>05 / 霓虹夜景</b>左品红 / 右青双色光 + 霓虹灯管与地面反光</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="case-sec alt">
+  <div class="container">
+    <div class="case-h">02 / LIGHT SETUP</div>
+    <h2>五时段光位表</h2>
+    <p class="case-lead">每个时段写死四个变量：主光方向与软硬、环境色、阴影形态、轮廓光颜色。罐体高光区映射环境色，让金属表面真的吃到环境。</p>
+    <table class="lighttable">
+      <thead><tr><th>时段</th><th>主光方向 / 软硬</th><th>环境色</th><th>阴影</th><th>轮廓光</th></tr></thead>
+      <tbody>
+        <tr><td>清晨柔光</td><td>左上 45°，大面积柔光</td><td><span class="sw" style="background:#F3E3C4"></span>暖米白</td><td>向右下延伸 185px，柔边</td><td>暖金 #FFE3B0</td></tr>
+        <tr><td>正午硬光</td><td>顶光偏左，硬光</td><td><span class="sw" style="background:#A9CFE5"></span>天蓝 + 米白</td><td>正下方短阴影，实边</td><td>纯白 #FFFFFF</td></tr>
+        <tr><td>黄昏金调</td><td>左侧低角度，侧逆光</td><td><span class="sw" style="background:#F0A24F"></span>暖橙渐变</td><td>向右长阴影 300px</td><td>琥珀 #FFB24D</td></tr>
+        <tr><td>蓝调时刻</td><td>顶光，冷色柔光</td><td><span class="sw" style="background:#285B78"></span>深蓝 + 光斑</td><td>正下方柔阴影</td><td>青蓝 #69CFFF</td></tr>
+        <tr><td>霓虹夜景</td><td>左右双色，侧光</td><td><span class="sw" style="background:#23113E"></span>深紫 + 霓虹灯管</td><td>正下方 + 地面霓虹反光</td><td>青 #42DCFF</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="case-sec">
+  <div class="container">
+    <div class="case-h">03 / METHOD</div>
+    <h2>方法与踩坑</h2>
+    <p class="case-lead">这个案例真正花时间的不是打光，是抠图。罐体边缘的暗边处理试了三版才对。</p>
+    <div class="sys-grid">
+      <div class="syscard">
+        <h3><small>PRODUCT MASTER / 产品母版</small>原罐像素 100% 保留</h3>
+        <ul>
+          <li><b>来源</b>：复用菠萝啤广告的产品定格图，不重新生成</li>
+          <li><b>抠图</b>：<code>grabCut</code> 矩形初始化 → 连通域筛主体</li>
+          <li><b>去污</b>：整圈缩边 16px + <code>cv2.inpaint</code> 边缘带替换</li>
+          <li><b>结果</b>：罐体轮廓干净，标签/水珠/顶盖罐底无损</li>
+        </ul>
+      </div>
+      <div class="syscard">
+        <h3><small>RELIGHT / 罐体受光</small>不换像素，只改受光</h3>
+        <ul>
+          <li><b>明暗映射</b>：按罐体横向/纵向位置生成光照图，左亮右暗或顶亮底暗</li>
+          <li><b>环境反射</b>：高光区按环境色混色（黄昏吃金、蓝调吃蓝）</li>
+          <li><b>霓虹双色</b>：左半罐体吃品红、右半吃青，过渡自然</li>
+          <li><b>保留</b>：标签颜色与文字不参与改色，只吃明暗</li>
+        </ul>
+      </div>
+      <div class="syscard">
+        <h3><small>PITFALL / 抠图踩坑</small>三次失败，一次比一次接近</h3>
+        <ul>
+          <li><s>第一版：亮度阈值法 → 把罐体白色高光和浅色文字一起剔掉，罐内出现空洞</s></li>
+          <li><s>第二版：只删极暗像素 → 黑边其实不是极暗，是中等亮度半透明暗金，删不掉</s></li>
+          <li><s>第三版：放宽阈值 → 误伤罐体上的菠萝叶和「廣氏」黑字，标签出现烂洞</s></li>
+          <li><b>正解</b>：颜色阈值必然误伤（黑边与罐体深色特征重叠）。改用整圈缩边 + inpaint 边缘带去污，罐体轮廓损失 16px 无感知。</li>
+        </ul>
+      </div>
+      <div class="syscard">
+        <h3><small>COMPOSITE / 合成</small>让产品落进场景</h3>
+        <ul>
+          <li><b>接触阴影</b>：罐底正下方椭圆暗影，方向与主光一致</li>
+          <li><b>投射阴影</b>：按主光方向做多边形长阴影，模糊度按软硬调</li>
+          <li><b>地面倒影</b>：罐体垂直翻转 + 纵向渐隐 + 模糊</li>
+          <li><b>暗角</b>：整体四角压暗，视线收向罐体</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="case-sec alt">
+  <div class="container">
+    <div class="case-h">04 / DESIGN JUDGEMENT</div>
+    <h2>三个关键判断</h2>
+    <div class="judge-grid">
+      <div class="judge"><b>为什么不让模型重画五罐</b><p>模型重画产品必然漂：标签文字会糊、配色会偏、结构会变形。用原罐像素 + 环境合成，五张是同一张罐体，只有光在变——这才是「光影可控」的干净证据。</p></div>
+      <div class="judge"><b>为什么环境色要映射进罐体</b><p>只改背景不改罐体，产品会像贴上去的。把环境色按明暗混进罐体高光区，金属表面才真的吃到环境——黄昏发金、蓝调发蓝、霓虹左右分色。</p></div>
+      <div class="judge"><b>为什么五张要同机位同比例</b><p>五张是「同一题材的五个光照判断」的并排比较，机位和比例必须锁死，否则观众会把构图差异误读成光影差异，对比就不成立。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="case-sec">
+  <div class="container">
+    <div class="case-h">05 / QUANTITY</div>
+    <h2>量化收尾</h2>
+    <div class="quant">
+      <div><b>5</b><span>个光照时段</span></div>
+      <div><b>100%</b><span>原罐像素保留</span></div>
+      <div><b>4 变量</b><span>每时段锁定（光位/环境色/阴影/轮廓光）</span></div>
+      <div><b>3 版</b><span>抠图方案迭代</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="case-sec alt">
+  <div class="container">
+    <span class="tagline">可复现配方 · REPRODUCIBLE</span>
+    <h2>这套光影怎么复刻</h2>
+    <p class="case-lead">核心是「原产品保留 + 四变量光位表」，可以套到任何产品。工程文件（母版、抠图脚本、合成脚本）保留在项目目录。</p>
+    <div class="sys-grid">
+      <div class="syscard">
+        <h3><small>PIPELINE / 流程</small></h3>
+        <ul>
+          <li>1 母版：一张干净产品图（正面、有清晰轮廓）</li>
+          <li>2 抠图：<code>grabCut</code> + 整圈缩边 + <code>inpaint</code> 边缘去污</li>
+          <li>3 光位表：每时段定主光方向/软硬、环境色、阴影、轮廓光</li>
+          <li>4 合成：背景渐变 + 受光映射 + 阴影 + 倒影 + 暗角</li>
+        </ul>
+      </div>
+      <div class="syscard">
+        <h3><small>CODE / 工程文件</small></h3>
+        <ul>
+          <li><code>refine_alpha.py</code>：抠图与边缘去污</li>
+          <li><code>make_lighting.py</code>：五时段合成，改 SCENES 即可套新场景</li>
+          <li>母版与中间产物在 <code>source/</code>，成品在 <code>out/</code></li>
+          <li>依赖：Pillow、NumPy、opencv-python-headless</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+</body>
+</html>

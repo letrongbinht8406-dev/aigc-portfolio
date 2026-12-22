@@ -25,7 +25,7 @@ window.PORTFOLIO = {
 
   /* ---------- 2. Hero 数据 ---------- */
   stats: [
-    { num: "4",    label: "能力板块 · 11 条案例线" },
+    { num: "4",    label: "能力板块 · 13 条案例线" },
     { num: "7年+", label: "视觉设计经验" },
     { num: "3年+", label: "AIGC 生产链路" }
   ],
@@ -301,6 +301,24 @@ window.PORTFOLIO = {
       cover: "assets/posters_rework/rework-escape.png",
       href: "case-posters-rework.html",
       tags: ["海报复刻", "版式拆解", "三种风格"]
+    },
+    {
+      num: "12",
+      kicker: "PRODUCT LIGHTING CONTROL",
+      title: "同一罐装产品 · 五时辰光影控制",
+      desc: "同一张罐体照片跑五个光照时段：清晨柔光 / 正午硬光 / 黄昏金调 / 蓝调时刻 / 霓虹夜景。原罐像素 100% 保留（grabcut 抠图 + inpaint 边缘去污），只重做环境光、阴影、轮廓光与倒影，罐体高光区映射环境色。含五时段光位表与抠图踩坑记录。",
+      cover: "assets/lighting/can-five-lights-cover.jpg",
+      href: "case-lighting.html",
+      tags: ["产品母版", "光影控制", "环境反射"]
+    },
+    {
+      num: "13",
+      kicker: "GAME EVENT KEY VISUAL",
+      title: "花火祭 · 游戏活动 KV",
+      desc: "对标 97 张真实游戏活动 KV 后两次纠错重做：前两版是暗调单角色（被判不达商业水准），第三版换方向为明亮 3D 黏土风 + 满场景多角色。三种画幅一套视觉语言，文字全部 HTML/CSS 排版。含三版迭代对照与方向纠错分析。",
+      cover: "assets/gamekv/kv-main.png",
+      href: "case-gamekv.html",
+      tags: ["对标调研", "3D 黏土风", "三版纠错"]
     }
   ],
 
