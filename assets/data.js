@@ -181,25 +181,23 @@ window.PORTFOLIO = {
       note: "排障思路：先看报错落在哪个节点，再判断是采样阶段还是加载阶段；采样阶段爆显存就降权重或切轻量底模，不盲目减分辨率。"
     },
     {
-      cover: "assets/img/work-kv.jpg",
+      cover: "assets/gamekv/kv-main.png",
       kicker: "GAME VISUAL",
-      title: "花火祭 · 游戏活动视觉落地",
-      desc: "自建日式手绘世界观「花火祭」，围绕一个运营活动做成套视觉：活动主 KV、横竖版 Banner、弹窗、Icon 系列。同一世界观同一视觉语言，成套一致、可直接进游戏 UI。",
-      tags: ["世界观设定", "活动 KV", "成套交付", "PS 精修"],
+      title: "花火祭 · 游戏活动 KV",
+      desc: "自建日式幻想世界观「花火祭」，做一套可直接投放的游戏活动 KV：16:9 主 KV、9:16 竖版投放、3:4 角色海报。AI 出无字厚涂底图，标题/按钮/活动信息全部 HTML/CSS 精确排版，同一视觉语言跨三种画幅。",
+      tags: ["世界观设定", "活动 KV", "三种画幅", "HTML 排版"],
       process: [
-        ["设定", "世界观文案：仲夏夜神社祭典、狐灵出没、御守兑换的故事线"],
-        ["生成", "AI 出概念场景与 KV 骨架：鸟居 + 花火 + 标题位"],
-        ["精修", "PS 修型调色，统一靛蓝夜幕 + 暖金主色"],
-        ["成套", "延展横 / 竖 Banner、弹窗与御守 / 狐面 / 灯笼 Icon"]
+        ["设定", "世界观：仲夏夜神社祭典、狐灵祈愿、御守集换的故事线"],
+        ["底图", "AI 出无字厚涂底图，提示词写死标题位留白（顶部/底部/左侧）"],
+        ["排版", "标题金色渐变 + 英文副标 + 金线分隔 + CTA 按钮，HTML/CSS 精确排版"],
+        ["成套", "主 KV / 竖版投放 / 角色海报三张，靛蓝夜幕 + 暖金主色统一"]
       ],
       gallery: [
-        { img: "assets/img/g4-scene.jpg",    cap: "概念场景 · 夏夜祭典鸟居" },
-        { img: "assets/img/g4-banner-h.jpg", cap: "横版 Banner · 商店大图" },
-        { img: "assets/img/g4-banner-v.jpg", cap: "竖版 Banner · 开屏投放" },
-        { img: "assets/img/snip-popup.jpg",  cap: "活动弹窗 · 限时活动视觉" },
-        { img: "assets/img/g4-delivery.jpg", cap: "成套交付 · 同世界观同视觉语言" }
+        { img: "assets/gamekv/kv-main.png",      cap: "活动主 KV · 16:9：鸟居 + 狐灵 + 花火，顶部标题位" },
+        { img: "assets/gamekv/kv-vertical.png",  cap: "竖版投放 KV · 9:16：同场景竖构图 + 底部 CTA" },
+        { img: "assets/gamekv/kv-character.png", cap: "角色海报 · 3:4：新角色玉面狐 + 左侧竖排标题" }
       ],
-      note: "KV 构图公式：鸟居 + 花火 + 标题位，视觉中心明确；配色锁定靛蓝夜幕 + 暖金主色。Icon（御守/狐面/灯笼）统一样式，可直接进游戏 UI——从世界观到成套物料一条链路交付。"
+      note: "KV 构图公式：鸟居 + 花火 + 角色视觉中心，标题位永远留干净夜空；三张共用靛蓝夜幕 + 暖金主色 + 朱红点色。文字全部代码排版（0 张 AI 出字），跨 16:9 / 9:16 / 3:4 三种画幅保持同一视觉语言。"
     }
   ],
 
