@@ -1,7 +1,7 @@
 /* ============================================================
  * data.js —— 葛雪峰 · AIGC 视觉设计师 作品集「内容层」
- * 四个能力板块 + 九条案例线（含「白菜 · 数字人口播流水线」「商业海报 · 氛围与字体」
- * 「菠萝啤卡点广告 · 50 秒五幕叙事」）。
+ * 四个能力板块 + 十三条案例线（含电商详情页、AI 视频、数字人口播、
+ * 商业海报、48.7s 卡点广告、五时辰光影与游戏活动 KV）。
  * ============================================================ */
 window.PORTFOLIO = {
 
@@ -32,7 +32,7 @@ window.PORTFOLIO = {
 
   /* ---------- 3. 专注方向 ---------- */
   focus: [
-    "配色构成",
+    "版式与海报设计",
     "光影把控",
     "ComfyUI 工作流",
     "游戏视觉落地",
@@ -105,7 +105,7 @@ window.PORTFOLIO = {
   tools: [
     {
       icon: "🎨", title: "图像生成", level: "CORE",
-      items: ["Midjourney", "Stable Diffusion", "ComfyUI", "Flux", "Seedream"]
+      items: ["Midjourney", "Stable Diffusion", "ComfyUI", "Flux", "Seedream", "Nano Banana"]
     },
     {
       icon: "🧩", title: "工作流与控制", level: "CORE",
@@ -113,7 +113,7 @@ window.PORTFOLIO = {
     },
     {
       icon: "🖌️", title: "后期精修与短视频成片", level: "ADVANCED",
-      items: ["Photoshop 精修合成", "Illustrator 矢量与版式", "剪映成片", "MiniMax H3 文生视频 / 图生视频", "即梦 Seedance 2.5", "IndexTTS2 情感配音", "ffmpeg 硬切与分层混音"]
+      items: ["Photoshop 精修合成", "Illustrator 矢量与版式", "MiniMax H3 / Pika H3 文生·图生视频", "即梦 Seedance 2.5", "IndexTTS2 情感配音", "剪映 / ffmpeg 剪辑与分层混音"]
     },
     {
       icon: "🤖", title: "文本与大模型", level: "DAILY",
@@ -146,22 +146,22 @@ window.PORTFOLIO = {
       cover: "assets/lighting/can-five-lights-cover.jpg",
       kicker: "LIGHTING",
       title: "同一罐装产品 · 五时辰光影控制",
-      desc: "以广氏菠萝啤罐装产品为唯一母版，原罐像素 100% 保留，跑通清晨柔光 / 正午硬光 / 黄昏金调 / 蓝调时刻 / 霓虹夜景 5 种光照环境。光照方向、阴影长度、环境反射、地面倒影随时段联动——光影是可以被精确指挥的。",
-      tags: ["产品母版", "光照词控制", "环境反射", "商业光影"],
+      desc: "以原创虚构品牌 SOLARIS 铝罐棚拍图为唯一母版，严格锁定罐体几何、机位、水珠与标签字标，跑通清晨柔光 / 正午硬光 / 黄昏金调 / 蓝调时刻 / 霓虹夜景 5 种物理光照环境——主光角度、金属反射、台面材质与接触阴影随时间精确联动。",
+      tags: ["原创产品母版", "物理重打光", "环境反射", "商业光影"],
       process: [
-        ["母版", "原罐抠图 + 边缘去污（grabcut + inpaint），罐体像素 100% 保留"],
-        ["光位", "每时段写死主光方向 / 软硬 / 色温，阴影与轮廓光联动"],
-        ["环境", "罐体高光区映射环境色：黄昏吃金、蓝调吃蓝、霓虹左右双色"],
-        ["合成", "接触阴影 + 地面倒影 + 暗角，逐张核验一致性"]
+        ["母版", "中性灰棚拍光定稿原创铝罐母版 SOLARIS，极简字标零错字、无版权风险"],
+        ["光位", "四变量光位表锁死主光方向 / 软硬 / 色温 / 台面介质，阴影与轮廓光联动"],
+        ["重打光", "五张全部以同一母版驱动 AI 物理重打光，金属肩部与水珠真实映射环境色"],
+        ["质检", "逐张放大验收标签拼写、同机位比例与零边缘瑕疵，五联横排对照成立"]
       ],
       gallery: [
-        { img: "assets/lighting/01_morning.png",  cap: "清晨柔光 · soft morning light：左上暖光 + 窗棂斜影" },
-        { img: "assets/lighting/02_noon.png",     cap: "正午硬光 · noon harsh sunlight：顶光 + 硬高光条纹" },
-        { img: "assets/lighting/03_dusk.png",     cap: "黄昏金调 · golden hour：低角度暖金 + 紫灰阴影" },
-        { img: "assets/lighting/04_bluehour.png", cap: "蓝调时刻 · blue hour：冷蓝顶光 + 青色轮廓" },
-        { img: "assets/lighting/05_neon.png",     cap: "霓虹夜景 · neon：左品红 / 右青双色 + 地面反光" }
+        { img: "assets/lighting/01_morning.png",  cap: "清晨柔光 · soft morning light：左上 45° 窗光 + 百叶窗斜影与洞石台面" },
+        { img: "assets/lighting/02_noon.png",     cap: "正午硬光 · noon harsh sunlight：5600K 顶光 + 锐利高光条纹与短实阴影" },
+        { img: "assets/lighting/03_dusk.png",     cap: "黄昏金调 · golden hour：低角度 3200K 暖金侧逆光 + 砂岩长阴影" },
+        { img: "assets/lighting/04_bluehour.png", cap: "蓝调时刻 · blue hour：8500K 冷蓝顶光 + 青色金属反射与城市散景" },
+        { img: "assets/lighting/05_neon.png",     cap: "霓虹夜景 · neon night：左品红 / 右电光青双色光 + 湿黑石水面倒影" }
       ],
-      note: "产品一致性用「原产品保留 + 环境光影合成」实现：五张是同一张罐体照片，只有环境光、阴影、反射在变——对比五张即可证明光影可控。抠图边缘用 inpaint 去污，避免背景色污染罐体轮廓。"
+      note: "本案例从早期 grabCut 抠图合成彻底推倒重制为「原创母版锁定 + AI 物理重打光」：五张保持完全一致的罐体、机位与标签，但金属拉丝面、冷凝水珠与承托台面均呈现真实的物理环境反射。"
     },
     {
       cover: "assets/img/g3-tshoot.jpg",
@@ -306,10 +306,10 @@ window.PORTFOLIO = {
       num: "12",
       kicker: "PRODUCT LIGHTING CONTROL",
       title: "同一罐装产品 · 五时辰光影控制",
-      desc: "同一张罐体照片跑五个光照时段：清晨柔光 / 正午硬光 / 黄昏金调 / 蓝调时刻 / 霓虹夜景。原罐像素 100% 保留（grabcut 抠图 + inpaint 边缘去污），只重做环境光、阴影、轮廓光与倒影，罐体高光区映射环境色。含五时段光位表与抠图踩坑记录。",
+      desc: "以原创虚构品牌 SOLARIS 铝罐棚拍图为唯一母版，锁定罐体几何、比例、机位与标签字标，跑通清晨柔光 / 正午硬光 / 黄昏金调 / 蓝调时刻 / 霓虹夜景五种物理重打光环境，金属反射与台面阴影随时间精准联动。含五时段光位表与路线升级复盘。",
       cover: "assets/lighting/can-five-lights-cover.jpg",
       href: "case-lighting.html",
-      tags: ["产品母版", "光影控制", "环境反射"]
+      tags: ["原创母版", "物理重打光", "五时段对照"]
     },
     {
       num: "13",
@@ -324,13 +324,14 @@ window.PORTFOLIO = {
 
   /* ---------- 6. 作品片段 ---------- */
   snippets: [
-    { img: "assets/posters_rework/rework-zen.png",    cap: "诸事皆顺 · 中式极简竖排" },
-    { img: "assets/posters_rework/rework-cat.png",    cap: "Don't touch my phone · 趣味手写" },
-    { img: "assets/img/snip-bluehour.jpg", cap: "蓝调时刻 · 城市灯光" },
-    { img: "assets/img/snip-popup.jpg",    cap: "活动弹窗 · 花火祭" },
-    { img: "assets/lighting/01_morning.png", cap: "罐装产品 · 清晨柔光" },
-    { img: "assets/lighting/05_neon.png",    cap: "罐装产品 · 霓虹夜景" },
-    { img: "assets/img/g2-dusk.jpg",       cap: "黄昏金调 · 同场景五时段" }
+    { img: "assets/posters_rework/rework-zen.png",   cap: "诸事皆顺 · 中式极简竖排" },
+    { img: "assets/posters_rework/rework-cat.png",   cap: "Don't touch my phone · 趣味手写" },
+    { img: "assets/lighting/01_morning.png",         cap: "SOLARIS · 清晨百叶窗柔光" },
+    { img: "assets/lighting/03_dusk.png",            cap: "SOLARIS · 黄昏金调侧逆光" },
+    { img: "assets/lighting/05_neon.png",            cap: "SOLARIS · 霓虹夜景双色光" },
+    { img: "assets/gamekv/kv-character.png",         cap: "花火祭 · 玉面狐角色海报" },
+    { img: "assets/pineapple/act2_city.jpg",         cap: "菠萝啤卡点广告 · 城市巨罐" },
+    { img: "assets/storage/storage_hero.png",        cap: "Classic Bear · 暖木主视觉" }
   ],
 
   /* ---------- 6.5 灵感库（参与项目精选图） ---------- */
@@ -377,7 +378,7 @@ window.PORTFOLIO = {
     {
       num: "05", title: "AI 短视频与数字人",
       desc: "分镜到成片一条链路，口型与配音可控。",
-      points: ["分镜脚本 → 出图 → 图生视频", "50s 五幕卡点广告：连续运动 + 硬切方向对齐 + 逐段 QC", "音频驱动口型 + 本地情感配音", "剪映成片与音画同步客观验收"]
+      points: ["分镜脚本 → 出图 → 图生视频", "48.7s 五幕卡点广告：连续运动 + 硬切方向对齐 + 逐段 QC", "音频驱动口型 + 本地情感配音", "剪映 / ffmpeg 剪辑与音画同步客观验收"]
     },
     {
       num: "06", title: "品牌视觉成套交付",
